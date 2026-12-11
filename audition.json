@@ -1,0 +1,2527 @@
+{
+ "format": "slt-audition",
+ "version": "20261212",
+ "refDryDb": -32.0,
+ "voices": [
+  {
+   "voice": {
+    "slug": "k-af_alloy",
+    "id": "kokoro:af_alloy",
+    "engine": "kokoro",
+    "sex": "F",
+    "accent": "US",
+    "licence": "Apache-2.0 (Kokoro-82M, hexgrad)",
+    "grade": "C",
+    "roles": [
+     "train"
+    ],
+    "note": "",
+    "speed": 0.82,
+    "surveyF0": 145.4,
+    "f0Band": "low",
+    "f0": {
+     "median": 145.6,
+     "p10": 122.8,
+     "p90": 176.2,
+     "voiced_frames": 2405
+    }
+   },
+   "sentences": [
+    {
+     "id": "a0",
+     "text": "The baker bought six red cups.",
+     "file": "audio/aud/k-af_alloy/s0.ogg",
+     "durS": 2.909,
+     "peakDb": -15.44,
+     "levelDb": [
+      -31.92,
+      -31.58
+     ]
+    },
+    {
+     "id": "a1",
+     "text": "The pilot washed nine old hats.",
+     "file": "audio/aud/k-af_alloy/s1.ogg",
+     "durS": 2.683,
+     "peakDb": -14.07,
+     "levelDb": [
+      -31.95,
+      -31.65
+     ]
+    },
+    {
+     "id": "a2",
+     "text": "The nurse carried two blue kites.",
+     "file": "audio/aud/k-af_alloy/s2.ogg",
+     "durS": 2.931,
+     "peakDb": -16.1,
+     "levelDb": [
+      -32.03,
+      -31.7
+     ]
+    },
+    {
+     "id": "a3",
+     "text": "The sailor dropped twelve new bells.",
+     "file": "audio/aud/k-af_alloy/s3.ogg",
+     "durS": 2.531,
+     "peakDb": -15.72,
+     "levelDb": [
+      -31.91,
+      -31.57
+     ]
+    }
+   ],
+   "maskers": {
+    "left": {
+     "file": "audio/aud/k-af_alloy/ml.ogg",
+     "durS": 48.085,
+     "peakDb": -7.78,
+     "levelDb": [
+      -28.75,
+      -33.27
+     ]
+    },
+    "right": {
+     "file": "audio/aud/k-af_alloy/mr.ogg",
+     "durS": 35.766,
+     "peakDb": -10.27,
+     "levelDb": [
+      -33.27,
+      -28.8
+     ]
+    }
+   }
+  },
+  {
+   "voice": {
+    "slug": "k-af_aoede",
+    "id": "kokoro:af_aoede",
+    "engine": "kokoro",
+    "sex": "F",
+    "accent": "US",
+    "licence": "Apache-2.0 (Kokoro-82M, hexgrad)",
+    "grade": "C+",
+    "roles": [
+     "train"
+    ],
+    "note": "",
+    "speed": 0.89,
+    "surveyF0": 177.8,
+    "f0Band": "low",
+    "f0": {
+     "median": 177.5,
+     "p10": 149.6,
+     "p90": 245.2,
+     "voiced_frames": 2591
+    }
+   },
+   "sentences": [
+    {
+     "id": "a0",
+     "text": "The baker bought six red cups.",
+     "file": "audio/aud/k-af_aoede/s0.ogg",
+     "durS": 1.764,
+     "peakDb": -15.96,
+     "levelDb": [
+      -31.92,
+      -31.63
+     ]
+    },
+    {
+     "id": "a1",
+     "text": "The pilot washed nine old hats.",
+     "file": "audio/aud/k-af_aoede/s1.ogg",
+     "durS": 1.809,
+     "peakDb": -17.62,
+     "levelDb": [
+      -31.89,
+      -31.61
+     ]
+    },
+    {
+     "id": "a2",
+     "text": "The nurse carried two blue kites.",
+     "file": "audio/aud/k-af_aoede/s2.ogg",
+     "durS": 1.734,
+     "peakDb": -19.18,
+     "levelDb": [
+      -31.82,
+      -31.54
+     ]
+    },
+    {
+     "id": "a3",
+     "text": "The sailor dropped twelve new bells.",
+     "file": "audio/aud/k-af_aoede/s3.ogg",
+     "durS": 1.872,
+     "peakDb": -17.75,
+     "levelDb": [
+      -31.87,
+      -31.59
+     ]
+    }
+   ],
+   "maskers": {
+    "left": {
+     "file": "audio/aud/k-af_aoede/ml.ogg",
+     "durS": 50.184,
+     "peakDb": -10.35,
+     "levelDb": [
+      -28.83,
+      -33.23
+     ]
+    },
+    "right": {
+     "file": "audio/aud/k-af_aoede/mr.ogg",
+     "durS": 35.142,
+     "peakDb": -11.37,
+     "levelDb": [
+      -33.08,
+      -28.83
+     ]
+    }
+   }
+  },
+  {
+   "voice": {
+    "slug": "k-af_bella",
+    "id": "kokoro:af_bella",
+    "engine": "kokoro",
+    "sex": "F",
+    "accent": "US",
+    "licence": "Apache-2.0 (Kokoro-82M, hexgrad)",
+    "grade": "A-",
+    "roles": [
+     "check"
+    ],
+    "note": "Check target",
+    "speed": 0.95,
+    "surveyF0": 202.9,
+    "f0Band": "mid",
+    "f0": {
+     "median": 202.8,
+     "p10": 171.3,
+     "p90": 253.9,
+     "voiced_frames": 2439
+    }
+   },
+   "sentences": [
+    {
+     "id": "a0",
+     "text": "The baker bought six red cups.",
+     "file": "audio/aud/k-af_bella/s0.ogg",
+     "durS": 1.664,
+     "peakDb": -13.1,
+     "levelDb": [
+      -31.92,
+      -31.63
+     ]
+    },
+    {
+     "id": "a1",
+     "text": "The pilot washed nine old hats.",
+     "file": "audio/aud/k-af_bella/s1.ogg",
+     "durS": 1.776,
+     "peakDb": -13.87,
+     "levelDb": [
+      -31.8,
+      -31.51
+     ]
+    },
+    {
+     "id": "a2",
+     "text": "The nurse carried two blue kites.",
+     "file": "audio/aud/k-af_bella/s2.ogg",
+     "durS": 1.59,
+     "peakDb": -13.96,
+     "levelDb": [
+      -31.7,
+      -31.44
+     ]
+    },
+    {
+     "id": "a3",
+     "text": "The sailor dropped twelve new bells.",
+     "file": "audio/aud/k-af_bella/s3.ogg",
+     "durS": 1.718,
+     "peakDb": -14.88,
+     "levelDb": [
+      -31.79,
+      -31.5
+     ]
+    }
+   ],
+   "maskers": {
+    "left": {
+     "file": "audio/aud/k-af_bella/ml.ogg",
+     "durS": 50.085,
+     "peakDb": -9.25,
+     "levelDb": [
+      -28.84,
+      -33.24
+     ]
+    },
+    "right": {
+     "file": "audio/aud/k-af_bella/mr.ogg",
+     "durS": 35.685,
+     "peakDb": -10.44,
+     "levelDb": [
+      -32.91,
+      -28.94
+     ]
+    }
+   }
+  },
+  {
+   "voice": {
+    "slug": "k-af_heart",
+    "id": "kokoro:af_heart",
+    "engine": "kokoro",
+    "sex": "F",
+    "accent": "US",
+    "licence": "Apache-2.0 (Kokoro-82M, hexgrad)",
+    "grade": "A",
+    "roles": [
+     "train"
+    ],
+    "note": "",
+    "speed": 0.94,
+    "surveyF0": 193.5,
+    "f0Band": "mid",
+    "f0": {
+     "median": 197.7,
+     "p10": 166.2,
+     "p90": 259.9,
+     "voiced_frames": 2264
+    }
+   },
+   "sentences": [
+    {
+     "id": "a0",
+     "text": "The baker bought six red cups.",
+     "file": "audio/aud/k-af_heart/s0.ogg",
+     "durS": 1.715,
+     "peakDb": -13.66,
+     "levelDb": [
+      -31.85,
+      -31.54
+     ]
+    },
+    {
+     "id": "a1",
+     "text": "The pilot washed nine old hats.",
+     "file": "audio/aud/k-af_heart/s1.ogg",
+     "durS": 1.853,
+     "peakDb": -14.72,
+     "levelDb": [
+      -31.86,
+      -31.56
+     ]
+    },
+    {
+     "id": "a2",
+     "text": "The nurse carried two blue kites.",
+     "file": "audio/aud/k-af_heart/s2.ogg",
+     "durS": 1.679,
+     "peakDb": -15.06,
+     "levelDb": [
+      -31.87,
+      -31.57
+     ]
+    },
+    {
+     "id": "a3",
+     "text": "The sailor dropped twelve new bells.",
+     "file": "audio/aud/k-af_heart/s3.ogg",
+     "durS": 1.78,
+     "peakDb": -15.81,
+     "levelDb": [
+      -31.9,
+      -31.59
+     ]
+    }
+   ],
+   "maskers": {
+    "left": {
+     "file": "audio/aud/k-af_heart/ml.ogg",
+     "durS": 48.262,
+     "peakDb": -7.79,
+     "levelDb": [
+      -28.74,
+      -33.73
+     ]
+    },
+    "right": {
+     "file": "audio/aud/k-af_heart/mr.ogg",
+     "durS": 34.573,
+     "peakDb": -9.79,
+     "levelDb": [
+      -33.58,
+      -28.75
+     ]
+    }
+   }
+  },
+  {
+   "voice": {
+    "slug": "k-af_kore",
+    "id": "kokoro:af_kore",
+    "engine": "kokoro",
+    "sex": "F",
+    "accent": "US",
+    "licence": "Apache-2.0 (Kokoro-82M, hexgrad)",
+    "grade": "C+",
+    "roles": [
+     "train"
+    ],
+    "note": "",
+    "speed": 0.92,
+    "surveyF0": 151.1,
+    "f0Band": "low",
+    "f0": {
+     "median": 149.4,
+     "p10": 112.8,
+     "p90": 225.6,
+     "voiced_frames": 2748
+    }
+   },
+   "sentences": [
+    {
+     "id": "a0",
+     "text": "The baker bought six red cups.",
+     "file": "audio/aud/k-af_kore/s0.ogg",
+     "durS": 1.75,
+     "peakDb": -16.42,
+     "levelDb": [
+      -31.79,
+      -31.47
+     ]
+    },
+    {
+     "id": "a1",
+     "text": "The pilot washed nine old hats.",
+     "file": "audio/aud/k-af_kore/s1.ogg",
+     "durS": 1.794,
+     "peakDb": -18.43,
+     "levelDb": [
+      -31.81,
+      -31.48
+     ]
+    },
+    {
+     "id": "a2",
+     "text": "The nurse carried two blue kites.",
+     "file": "audio/aud/k-af_kore/s2.ogg",
+     "durS": 1.72,
+     "peakDb": -19.11,
+     "levelDb": [
+      -31.85,
+      -31.55
+     ]
+    },
+    {
+     "id": "a3",
+     "text": "The sailor dropped twelve new bells.",
+     "file": "audio/aud/k-af_kore/s3.ogg",
+     "durS": 1.845,
+     "peakDb": -17.4,
+     "levelDb": [
+      -31.77,
+      -31.46
+     ]
+    }
+   ],
+   "maskers": {
+    "left": {
+     "file": "audio/aud/k-af_kore/ml.ogg",
+     "durS": 52.488,
+     "peakDb": -12.39,
+     "levelDb": [
+      -28.78,
+      -33.17
+     ]
+    },
+    "right": {
+     "file": "audio/aud/k-af_kore/mr.ogg",
+     "durS": 37.164,
+     "peakDb": -12.29,
+     "levelDb": [
+      -33.01,
+      -28.8
+     ]
+    }
+   }
+  },
+  {
+   "voice": {
+    "slug": "k-af_nicole",
+    "id": "kokoro:af_nicole",
+    "engine": "kokoro",
+    "sex": "F",
+    "accent": "US",
+    "licence": "Apache-2.0 (Kokoro-82M, hexgrad)",
+    "grade": "B-",
+    "roles": [
+     "train"
+    ],
+    "note": "Breathy delivery: check by ear",
+    "speed": 1.1,
+    "surveyF0": 159.1,
+    "f0Band": "low",
+    "f0": {
+     "median": 154.4,
+     "p10": 75.7,
+     "p90": 191.4,
+     "voiced_frames": 1514
+    }
+   },
+   "sentences": [
+    {
+     "id": "a0",
+     "text": "The baker bought six red cups.",
+     "file": "audio/aud/k-af_nicole/s0.ogg",
+     "durS": 1.954,
+     "peakDb": -14.73,
+     "levelDb": [
+      -32.13,
+      -31.75
+     ]
+    },
+    {
+     "id": "a1",
+     "text": "The pilot washed nine old hats.",
+     "file": "audio/aud/k-af_nicole/s1.ogg",
+     "durS": 2.284,
+     "peakDb": -17.38,
+     "levelDb": [
+      -32.14,
+      -31.76
+     ]
+    },
+    {
+     "id": "a2",
+     "text": "The nurse carried two blue kites.",
+     "file": "audio/aud/k-af_nicole/s2.ogg",
+     "durS": 2.011,
+     "peakDb": -15.3,
+     "levelDb": [
+      -32.02,
+      -31.63
+     ]
+    },
+    {
+     "id": "a3",
+     "text": "The sailor dropped twelve new bells.",
+     "file": "audio/aud/k-af_nicole/s3.ogg",
+     "durS": 2.229,
+     "peakDb": -15.11,
+     "levelDb": [
+      -32.21,
+      -31.83
+     ]
+    }
+   ],
+   "maskers": {
+    "left": {
+     "file": "audio/aud/k-af_nicole/ml.ogg",
+     "durS": 66.454,
+     "peakDb": -8.09,
+     "levelDb": [
+      -29.09,
+      -33.39
+     ]
+    },
+    "right": {
+     "file": "audio/aud/k-af_nicole/mr.ogg",
+     "durS": 48.531,
+     "peakDb": -9.37,
+     "levelDb": [
+      -33.41,
+      -29.19
+     ]
+    }
+   }
+  },
+  {
+   "voice": {
+    "slug": "k-af_nova",
+    "id": "kokoro:af_nova",
+    "engine": "kokoro",
+    "sex": "F",
+    "accent": "US",
+    "licence": "Apache-2.0 (Kokoro-82M, hexgrad)",
+    "grade": "C",
+    "roles": [
+     "train"
+    ],
+    "note": "",
+    "speed": 0.82,
+    "surveyF0": 155.6,
+    "f0Band": "low",
+    "f0": {
+     "median": 159.5,
+     "p10": 136.0,
+     "p90": 202.0,
+     "voiced_frames": 2485
+    }
+   },
+   "sentences": [
+    {
+     "id": "a0",
+     "text": "The baker bought six red cups.",
+     "file": "audio/aud/k-af_nova/s0.ogg",
+     "durS": 2.44,
+     "peakDb": -15.81,
+     "levelDb": [
+      -32.09,
+      -31.76
+     ]
+    },
+    {
+     "id": "a1",
+     "text": "The pilot washed nine old hats.",
+     "file": "audio/aud/k-af_nova/s1.ogg",
+     "durS": 2.535,
+     "peakDb": -14.89,
+     "levelDb": [
+      -32.07,
+      -31.7
+     ]
+    },
+    {
+     "id": "a2",
+     "text": "The nurse carried two blue kites.",
+     "file": "audio/aud/k-af_nova/s2.ogg",
+     "durS": 2.464,
+     "peakDb": -17.38,
+     "levelDb": [
+      -32.02,
+      -31.71
+     ]
+    },
+    {
+     "id": "a3",
+     "text": "The sailor dropped twelve new bells.",
+     "file": "audio/aud/k-af_nova/s3.ogg",
+     "durS": 2.442,
+     "peakDb": -16.89,
+     "levelDb": [
+      -32.12,
+      -31.8
+     ]
+    }
+   ],
+   "maskers": {
+    "left": {
+     "file": "audio/aud/k-af_nova/ml.ogg",
+     "durS": 46.937,
+     "peakDb": -10.48,
+     "levelDb": [
+      -28.7,
+      -33.64
+     ]
+    },
+    "right": {
+     "file": "audio/aud/k-af_nova/mr.ogg",
+     "durS": 35.046,
+     "peakDb": -10.2,
+     "levelDb": [
+      -33.53,
+      -28.76
+     ]
+    }
+   }
+  },
+  {
+   "voice": {
+    "slug": "k-af_sarah",
+    "id": "kokoro:af_sarah",
+    "engine": "kokoro",
+    "sex": "F",
+    "accent": "US",
+    "licence": "Apache-2.0 (Kokoro-82M, hexgrad)",
+    "grade": "C+",
+    "roles": [
+     "check-dv"
+    ],
+    "note": "Check masker 1",
+    "speed": 0.9,
+    "surveyF0": 194.6,
+    "f0Band": "mid",
+    "f0": {
+     "median": 193.6,
+     "p10": 149.7,
+     "p90": 271.8,
+     "voiced_frames": 2314
+    }
+   },
+   "sentences": [
+    {
+     "id": "a0",
+     "text": "The baker bought six red cups.",
+     "file": "audio/aud/k-af_sarah/s0.ogg",
+     "durS": 1.831,
+     "peakDb": -14.19,
+     "levelDb": [
+      -31.89,
+      -31.5
+     ]
+    },
+    {
+     "id": "a1",
+     "text": "The pilot washed nine old hats.",
+     "file": "audio/aud/k-af_sarah/s1.ogg",
+     "durS": 1.891,
+     "peakDb": -13.72,
+     "levelDb": [
+      -31.94,
+      -31.58
+     ]
+    },
+    {
+     "id": "a2",
+     "text": "The nurse carried two blue kites.",
+     "file": "audio/aud/k-af_sarah/s2.ogg",
+     "durS": 1.704,
+     "peakDb": -14.41,
+     "levelDb": [
+      -31.83,
+      -31.47
+     ]
+    },
+    {
+     "id": "a3",
+     "text": "The sailor dropped twelve new bells.",
+     "file": "audio/aud/k-af_sarah/s3.ogg",
+     "durS": 1.972,
+     "peakDb": -16.63,
+     "levelDb": [
+      -31.91,
+      -31.55
+     ]
+    }
+   ],
+   "maskers": {
+    "left": {
+     "file": "audio/aud/k-af_sarah/ml.ogg",
+     "durS": 48.448,
+     "peakDb": -10.0,
+     "levelDb": [
+      -28.51,
+      -33.76
+     ]
+    },
+    "right": {
+     "file": "audio/aud/k-af_sarah/mr.ogg",
+     "durS": 34.336,
+     "peakDb": -10.66,
+     "levelDb": [
+      -33.57,
+      -28.49
+     ]
+    }
+   }
+  },
+  {
+   "voice": {
+    "slug": "k-af_sky",
+    "id": "kokoro:af_sky",
+    "engine": "kokoro",
+    "sex": "F",
+    "accent": "US",
+    "licence": "Apache-2.0 (Kokoro-82M, hexgrad)",
+    "grade": "C-",
+    "roles": [
+     "train"
+    ],
+    "note": "",
+    "speed": 0.87,
+    "surveyF0": 151.6,
+    "f0Band": "low",
+    "f0": {
+     "median": 156.2,
+     "p10": 128.6,
+     "p90": 211.1,
+     "voiced_frames": 2353
+    }
+   },
+   "sentences": [
+    {
+     "id": "a0",
+     "text": "The baker bought six red cups.",
+     "file": "audio/aud/k-af_sky/s0.ogg",
+     "durS": 2.072,
+     "peakDb": -16.24,
+     "levelDb": [
+      -31.92,
+      -31.58
+     ]
+    },
+    {
+     "id": "a1",
+     "text": "The pilot washed nine old hats.",
+     "file": "audio/aud/k-af_sky/s1.ogg",
+     "durS": 2.266,
+     "peakDb": -17.23,
+     "levelDb": [
+      -31.99,
+      -31.66
+     ]
+    },
+    {
+     "id": "a2",
+     "text": "The nurse carried two blue kites.",
+     "file": "audio/aud/k-af_sky/s2.ogg",
+     "durS": 1.975,
+     "peakDb": -17.39,
+     "levelDb": [
+      -31.95,
+      -31.63
+     ]
+    },
+    {
+     "id": "a3",
+     "text": "The sailor dropped twelve new bells.",
+     "file": "audio/aud/k-af_sky/s3.ogg",
+     "durS": 2.183,
+     "peakDb": -14.39,
+     "levelDb": [
+      -31.81,
+      -31.47
+     ]
+    }
+   ],
+   "maskers": {
+    "left": {
+     "file": "audio/aud/k-af_sky/ml.ogg",
+     "durS": 48.267,
+     "peakDb": -9.74,
+     "levelDb": [
+      -28.78,
+      -33.31
+     ]
+    },
+    "right": {
+     "file": "audio/aud/k-af_sky/mr.ogg",
+     "durS": 35.064,
+     "peakDb": -10.85,
+     "levelDb": [
+      -33.28,
+      -28.91
+     ]
+    }
+   }
+  },
+  {
+   "voice": {
+    "slug": "k-am_fenrir",
+    "id": "kokoro:am_fenrir",
+    "engine": "kokoro",
+    "sex": "M",
+    "accent": "US",
+    "licence": "Apache-2.0 (Kokoro-82M, hexgrad)",
+    "grade": "C+",
+    "roles": [
+     "train"
+    ],
+    "note": "",
+    "speed": 0.89,
+    "surveyF0": 136.0,
+    "f0Band": "high",
+    "f0": {
+     "median": 131.8,
+     "p10": 96.6,
+     "p90": 212.0,
+     "voiced_frames": 2531
+    }
+   },
+   "sentences": [
+    {
+     "id": "a0",
+     "text": "The baker bought six red cups.",
+     "file": "audio/aud/k-am_fenrir/s0.ogg",
+     "durS": 1.73,
+     "peakDb": -13.98,
+     "levelDb": [
+      -31.8,
+      -31.42
+     ]
+    },
+    {
+     "id": "a1",
+     "text": "The pilot washed nine old hats.",
+     "file": "audio/aud/k-am_fenrir/s1.ogg",
+     "durS": 1.791,
+     "peakDb": -13.89,
+     "levelDb": [
+      -31.94,
+      -31.54
+     ]
+    },
+    {
+     "id": "a2",
+     "text": "The nurse carried two blue kites.",
+     "file": "audio/aud/k-am_fenrir/s2.ogg",
+     "durS": 1.646,
+     "peakDb": -12.95,
+     "levelDb": [
+      -31.83,
+      -31.47
+     ]
+    },
+    {
+     "id": "a3",
+     "text": "The sailor dropped twelve new bells.",
+     "file": "audio/aud/k-am_fenrir/s3.ogg",
+     "durS": 1.758,
+     "peakDb": -12.56,
+     "levelDb": [
+      -31.9,
+      -31.52
+     ]
+    }
+   ],
+   "maskers": {
+    "left": {
+     "file": "audio/aud/k-am_fenrir/ml.ogg",
+     "durS": 51.701,
+     "peakDb": -7.26,
+     "levelDb": [
+      -28.51,
+      -33.58
+     ]
+    },
+    "right": {
+     "file": "audio/aud/k-am_fenrir/mr.ogg",
+     "durS": 36.159,
+     "peakDb": -10.2,
+     "levelDb": [
+      -33.5,
+      -28.57
+     ]
+    }
+   }
+  },
+  {
+   "voice": {
+    "slug": "k-am_michael",
+    "id": "kokoro:am_michael",
+    "engine": "kokoro",
+    "sex": "M",
+    "accent": "US",
+    "licence": "Apache-2.0 (Kokoro-82M, hexgrad)",
+    "grade": "C+",
+    "roles": [
+     "train"
+    ],
+    "note": "",
+    "speed": 1.0,
+    "surveyF0": 111.2,
+    "f0Band": "mid",
+    "f0": {
+     "median": 116.2,
+     "p10": 93.9,
+     "p90": 154.6,
+     "voiced_frames": 2413
+    }
+   },
+   "sentences": [
+    {
+     "id": "a0",
+     "text": "The baker bought six red cups.",
+     "file": "audio/aud/k-am_michael/s0.ogg",
+     "durS": 1.812,
+     "peakDb": -13.11,
+     "levelDb": [
+      -31.96,
+      -31.59
+     ]
+    },
+    {
+     "id": "a1",
+     "text": "The pilot washed nine old hats.",
+     "file": "audio/aud/k-am_michael/s1.ogg",
+     "durS": 1.921,
+     "peakDb": -12.56,
+     "levelDb": [
+      -32.12,
+      -31.7
+     ]
+    },
+    {
+     "id": "a2",
+     "text": "The nurse carried two blue kites.",
+     "file": "audio/aud/k-am_michael/s2.ogg",
+     "durS": 1.779,
+     "peakDb": -12.95,
+     "levelDb": [
+      -32.11,
+      -31.72
+     ]
+    },
+    {
+     "id": "a3",
+     "text": "The sailor dropped twelve new bells.",
+     "file": "audio/aud/k-am_michael/s3.ogg",
+     "durS": 1.922,
+     "peakDb": -15.39,
+     "levelDb": [
+      -31.93,
+      -31.55
+     ]
+    }
+   ],
+   "maskers": {
+    "left": {
+     "file": "audio/aud/k-am_michael/ml.ogg",
+     "durS": 50.565,
+     "peakDb": -7.41,
+     "levelDb": [
+      -28.68,
+      -33.94
+     ]
+    },
+    "right": {
+     "file": "audio/aud/k-am_michael/mr.ogg",
+     "durS": 36.338,
+     "peakDb": -6.86,
+     "levelDb": [
+      -33.74,
+      -28.53
+     ]
+    }
+   }
+  },
+  {
+   "voice": {
+    "slug": "k-am_onyx",
+    "id": "kokoro:am_onyx",
+    "engine": "kokoro",
+    "sex": "M",
+    "accent": "US",
+    "licence": "Apache-2.0 (Kokoro-82M, hexgrad)",
+    "grade": "D",
+    "roles": [
+     "train"
+    ],
+    "note": "Reserve (grade D): low-pitch male",
+    "speed": 0.83,
+    "surveyF0": 84.8,
+    "f0Band": "low",
+    "f0": {
+     "median": 87.3,
+     "p10": 78.8,
+     "p90": 103.8,
+     "voiced_frames": 2404
+    }
+   },
+   "sentences": [
+    {
+     "id": "a0",
+     "text": "The baker bought six red cups.",
+     "file": "audio/aud/k-am_onyx/s0.ogg",
+     "durS": 2.907,
+     "peakDb": -14.27,
+     "levelDb": [
+      -31.87,
+      -31.53
+     ]
+    },
+    {
+     "id": "a1",
+     "text": "The pilot washed nine old hats.",
+     "file": "audio/aud/k-am_onyx/s1.ogg",
+     "durS": 2.977,
+     "peakDb": -14.03,
+     "levelDb": [
+      -31.94,
+      -31.58
+     ]
+    },
+    {
+     "id": "a2",
+     "text": "The nurse carried two blue kites.",
+     "file": "audio/aud/k-am_onyx/s2.ogg",
+     "durS": 2.839,
+     "peakDb": -16.91,
+     "levelDb": [
+      -31.98,
+      -31.68
+     ]
+    },
+    {
+     "id": "a3",
+     "text": "The sailor dropped twelve new bells.",
+     "file": "audio/aud/k-am_onyx/s3.ogg",
+     "durS": 2.906,
+     "peakDb": -14.18,
+     "levelDb": [
+      -32.02,
+      -31.71
+     ]
+    }
+   ],
+   "maskers": {
+    "left": {
+     "file": "audio/aud/k-am_onyx/ml.ogg",
+     "durS": 49.171,
+     "peakDb": -6.97,
+     "levelDb": [
+      -28.82,
+      -33.18
+     ]
+    },
+    "right": {
+     "file": "audio/aud/k-am_onyx/mr.ogg",
+     "durS": 35.852,
+     "peakDb": -6.48,
+     "levelDb": [
+      -33.41,
+      -28.84
+     ]
+    }
+   }
+  },
+  {
+   "voice": {
+    "slug": "k-am_puck",
+    "id": "kokoro:am_puck",
+    "engine": "kokoro",
+    "sex": "M",
+    "accent": "US",
+    "licence": "Apache-2.0 (Kokoro-82M, hexgrad)",
+    "grade": "C+",
+    "roles": [
+     "train"
+    ],
+    "note": "",
+    "speed": 0.89,
+    "surveyF0": 106.8,
+    "f0Band": "mid",
+    "f0": {
+     "median": 106.7,
+     "p10": 85.1,
+     "p90": 177.8,
+     "voiced_frames": 2476
+    }
+   },
+   "sentences": [
+    {
+     "id": "a0",
+     "text": "The baker bought six red cups.",
+     "file": "audio/aud/k-am_puck/s0.ogg",
+     "durS": 1.735,
+     "peakDb": -14.98,
+     "levelDb": [
+      -31.89,
+      -31.61
+     ]
+    },
+    {
+     "id": "a1",
+     "text": "The pilot washed nine old hats.",
+     "file": "audio/aud/k-am_puck/s1.ogg",
+     "durS": 1.672,
+     "peakDb": -14.71,
+     "levelDb": [
+      -31.89,
+      -31.54
+     ]
+    },
+    {
+     "id": "a2",
+     "text": "The nurse carried two blue kites.",
+     "file": "audio/aud/k-am_puck/s2.ogg",
+     "durS": 1.626,
+     "peakDb": -16.37,
+     "levelDb": [
+      -31.82,
+      -31.55
+     ]
+    },
+    {
+     "id": "a3",
+     "text": "The sailor dropped twelve new bells.",
+     "file": "audio/aud/k-am_puck/s3.ogg",
+     "durS": 1.78,
+     "peakDb": -15.0,
+     "levelDb": [
+      -31.89,
+      -31.57
+     ]
+    }
+   ],
+   "maskers": {
+    "left": {
+     "file": "audio/aud/k-am_puck/ml.ogg",
+     "durS": 52.35,
+     "peakDb": -9.17,
+     "levelDb": [
+      -28.68,
+      -33.5
+     ]
+    },
+    "right": {
+     "file": "audio/aud/k-am_puck/mr.ogg",
+     "durS": 36.733,
+     "peakDb": -10.28,
+     "levelDb": [
+      -33.53,
+      -28.65
+     ]
+    }
+   }
+  },
+  {
+   "voice": {
+    "slug": "k-bf_emma",
+    "id": "kokoro:bf_emma",
+    "engine": "kokoro",
+    "sex": "F",
+    "accent": "GB",
+    "licence": "Apache-2.0 (Kokoro-82M, hexgrad)",
+    "grade": "B-",
+    "roles": [
+     "train"
+    ],
+    "note": "",
+    "speed": 0.86,
+    "surveyF0": 177.5,
+    "f0Band": "low",
+    "f0": {
+     "median": 183.3,
+     "p10": 156.4,
+     "p90": 214.8,
+     "voiced_frames": 2331
+    }
+   },
+   "sentences": [
+    {
+     "id": "a0",
+     "text": "The baker bought six red cups.",
+     "file": "audio/aud/k-bf_emma/s0.ogg",
+     "durS": 2.106,
+     "peakDb": -15.15,
+     "levelDb": [
+      -32.02,
+      -31.63
+     ]
+    },
+    {
+     "id": "a1",
+     "text": "The pilot washed nine old hats.",
+     "file": "audio/aud/k-bf_emma/s1.ogg",
+     "durS": 2.217,
+     "peakDb": -15.56,
+     "levelDb": [
+      -32.06,
+      -31.66
+     ]
+    },
+    {
+     "id": "a2",
+     "text": "The nurse carried two blue kites.",
+     "file": "audio/aud/k-bf_emma/s2.ogg",
+     "durS": 2.095,
+     "peakDb": -16.64,
+     "levelDb": [
+      -32.07,
+      -31.69
+     ]
+    },
+    {
+     "id": "a3",
+     "text": "The sailor dropped twelve new bells.",
+     "file": "audio/aud/k-bf_emma/s3.ogg",
+     "durS": 2.118,
+     "peakDb": -16.09,
+     "levelDb": [
+      -31.96,
+      -31.62
+     ]
+    }
+   ],
+   "maskers": {
+    "left": {
+     "file": "audio/aud/k-bf_emma/ml.ogg",
+     "durS": 47.354,
+     "peakDb": -9.86,
+     "levelDb": [
+      -28.69,
+      -34.05
+     ]
+    },
+    "right": {
+     "file": "audio/aud/k-bf_emma/mr.ogg",
+     "durS": 33.724,
+     "peakDb": -9.59,
+     "levelDb": [
+      -33.93,
+      -28.7
+     ]
+    }
+   }
+  },
+  {
+   "voice": {
+    "slug": "k-bf_isabella",
+    "id": "kokoro:bf_isabella",
+    "engine": "kokoro",
+    "sex": "F",
+    "accent": "GB",
+    "licence": "Apache-2.0 (Kokoro-82M, hexgrad)",
+    "grade": "C",
+    "roles": [
+     "check-dv"
+    ],
+    "note": "Check masker 2",
+    "speed": 0.86,
+    "surveyF0": 196.1,
+    "f0Band": "mid",
+    "f0": {
+     "median": 205.3,
+     "p10": 175.5,
+     "p90": 246.7,
+     "voiced_frames": 2184
+    }
+   },
+   "sentences": [
+    {
+     "id": "a0",
+     "text": "The baker bought six red cups.",
+     "file": "audio/aud/k-bf_isabella/s0.ogg",
+     "durS": 2.25,
+     "peakDb": -16.18,
+     "levelDb": [
+      -31.8,
+      -31.48
+     ]
+    },
+    {
+     "id": "a1",
+     "text": "The pilot washed nine old hats.",
+     "file": "audio/aud/k-bf_isabella/s1.ogg",
+     "durS": 2.441,
+     "peakDb": -17.59,
+     "levelDb": [
+      -31.88,
+      -31.58
+     ]
+    },
+    {
+     "id": "a2",
+     "text": "The nurse carried two blue kites.",
+     "file": "audio/aud/k-bf_isabella/s2.ogg",
+     "durS": 2.171,
+     "peakDb": -19.02,
+     "levelDb": [
+      -31.95,
+      -31.67
+     ]
+    },
+    {
+     "id": "a3",
+     "text": "The sailor dropped twelve new bells.",
+     "file": "audio/aud/k-bf_isabella/s3.ogg",
+     "durS": 2.331,
+     "peakDb": -18.29,
+     "levelDb": [
+      -31.87,
+      -31.57
+     ]
+    }
+   ],
+   "maskers": {
+    "left": {
+     "file": "audio/aud/k-bf_isabella/ml.ogg",
+     "durS": 47.993,
+     "peakDb": -11.35,
+     "levelDb": [
+      -28.91,
+      -33.83
+     ]
+    },
+    "right": {
+     "file": "audio/aud/k-bf_isabella/mr.ogg",
+     "durS": 33.643,
+     "peakDb": -11.64,
+     "levelDb": [
+      -33.55,
+      -28.85
+     ]
+    }
+   }
+  },
+  {
+   "voice": {
+    "slug": "k-bm_fable",
+    "id": "kokoro:bm_fable",
+    "engine": "kokoro",
+    "sex": "M",
+    "accent": "GB",
+    "licence": "Apache-2.0 (Kokoro-82M, hexgrad)",
+    "grade": "C",
+    "roles": [
+     "train"
+    ],
+    "note": "",
+    "speed": 0.83,
+    "surveyF0": 112.4,
+    "f0Band": "mid",
+    "f0": {
+     "median": 119.4,
+     "p10": 86.5,
+     "p90": 160.9,
+     "voiced_frames": 2102
+    }
+   },
+   "sentences": [
+    {
+     "id": "a0",
+     "text": "The baker bought six red cups.",
+     "file": "audio/aud/k-bm_fable/s0.ogg",
+     "durS": 2.958,
+     "peakDb": -11.04,
+     "levelDb": [
+      -32.11,
+      -31.79
+     ]
+    },
+    {
+     "id": "a1",
+     "text": "The pilot washed nine old hats.",
+     "file": "audio/aud/k-bm_fable/s1.ogg",
+     "durS": 3.126,
+     "peakDb": -12.55,
+     "levelDb": [
+      -32.32,
+      -31.95
+     ]
+    },
+    {
+     "id": "a2",
+     "text": "The nurse carried two blue kites.",
+     "file": "audio/aud/k-bm_fable/s2.ogg",
+     "durS": 3.008,
+     "peakDb": -13.96,
+     "levelDb": [
+      -32.27,
+      -31.98
+     ]
+    },
+    {
+     "id": "a3",
+     "text": "The sailor dropped twelve new bells.",
+     "file": "audio/aud/k-bm_fable/s3.ogg",
+     "durS": 3.056,
+     "peakDb": -11.84,
+     "levelDb": [
+      -32.05,
+      -31.84
+     ]
+    }
+   ],
+   "maskers": {
+    "left": {
+     "file": "audio/aud/k-bm_fable/ml.ogg",
+     "durS": 50.229,
+     "peakDb": -3.17,
+     "levelDb": [
+      -27.33,
+      -35.16
+     ]
+    },
+    "right": {
+     "file": "audio/aud/k-bm_fable/mr.ogg",
+     "durS": 36.423,
+     "peakDb": -6.26,
+     "levelDb": [
+      -34.96,
+      -27.88
+     ]
+    }
+   }
+  },
+  {
+   "voice": {
+    "slug": "k-bm_george",
+    "id": "kokoro:bm_george",
+    "engine": "kokoro",
+    "sex": "M",
+    "accent": "GB",
+    "licence": "Apache-2.0 (Kokoro-82M, hexgrad)",
+    "grade": "C",
+    "roles": [
+     "train"
+    ],
+    "note": "",
+    "speed": 0.98,
+    "surveyF0": 139.9,
+    "f0Band": "high",
+    "f0": {
+     "median": 140.7,
+     "p10": 108.4,
+     "p90": 171.4,
+     "voiced_frames": 3023
+    }
+   },
+   "sentences": [
+    {
+     "id": "a0",
+     "text": "The baker bought six red cups.",
+     "file": "audio/aud/k-bm_george/s0.ogg",
+     "durS": 2.244,
+     "peakDb": -16.8,
+     "levelDb": [
+      -32.06,
+      -31.69
+     ]
+    },
+    {
+     "id": "a1",
+     "text": "The pilot washed nine old hats.",
+     "file": "audio/aud/k-bm_george/s1.ogg",
+     "durS": 2.429,
+     "peakDb": -18.16,
+     "levelDb": [
+      -32.1,
+      -31.73
+     ]
+    },
+    {
+     "id": "a2",
+     "text": "The nurse carried two blue kites.",
+     "file": "audio/aud/k-bm_george/s2.ogg",
+     "durS": 2.239,
+     "peakDb": -17.79,
+     "levelDb": [
+      -32.04,
+      -31.69
+     ]
+    },
+    {
+     "id": "a3",
+     "text": "The sailor dropped twelve new bells.",
+     "file": "audio/aud/k-bm_george/s3.ogg",
+     "durS": 2.251,
+     "peakDb": -17.97,
+     "levelDb": [
+      -32.05,
+      -31.69
+     ]
+    }
+   ],
+   "maskers": {
+    "left": {
+     "file": "audio/aud/k-bm_george/ml.ogg",
+     "durS": 50.179,
+     "peakDb": -12.33,
+     "levelDb": [
+      -29.13,
+      -33.32
+     ]
+    },
+    "right": {
+     "file": "audio/aud/k-bm_george/mr.ogg",
+     "durS": 36.191,
+     "peakDb": -13.58,
+     "levelDb": [
+      -33.28,
+      -29.25
+     ]
+    }
+   }
+  },
+  {
+   "voice": {
+    "slug": "k-bm_lewis",
+    "id": "kokoro:bm_lewis",
+    "engine": "kokoro",
+    "sex": "M",
+    "accent": "GB",
+    "licence": "Apache-2.0 (Kokoro-82M, hexgrad)",
+    "grade": "D+",
+    "roles": [
+     "train"
+    ],
+    "note": "Reserve (grade D+): low-pitch male",
+    "speed": 0.99,
+    "surveyF0": 87.7,
+    "f0Band": "low",
+    "f0": {
+     "median": 90.3,
+     "p10": 69.7,
+     "p90": 125.2,
+     "voiced_frames": 2137
+    }
+   },
+   "sentences": [
+    {
+     "id": "a0",
+     "text": "The baker bought six red cups.",
+     "file": "audio/aud/k-bm_lewis/s0.ogg",
+     "durS": 1.875,
+     "peakDb": -12.36,
+     "levelDb": [
+      -31.97,
+      -31.56
+     ]
+    },
+    {
+     "id": "a1",
+     "text": "The pilot washed nine old hats.",
+     "file": "audio/aud/k-bm_lewis/s1.ogg",
+     "durS": 2.17,
+     "peakDb": -12.93,
+     "levelDb": [
+      -32.1,
+      -31.67
+     ]
+    },
+    {
+     "id": "a2",
+     "text": "The nurse carried two blue kites.",
+     "file": "audio/aud/k-bm_lewis/s2.ogg",
+     "durS": 1.944,
+     "peakDb": -13.95,
+     "levelDb": [
+      -31.81,
+      -31.38
+     ]
+    },
+    {
+     "id": "a3",
+     "text": "The sailor dropped twelve new bells.",
+     "file": "audio/aud/k-bm_lewis/s3.ogg",
+     "durS": 1.967,
+     "peakDb": -14.45,
+     "levelDb": [
+      -31.92,
+      -31.51
+     ]
+    }
+   ],
+   "maskers": {
+    "left": {
+     "file": "audio/aud/k-bm_lewis/ml.ogg",
+     "durS": 49.899,
+     "peakDb": -8.4,
+     "levelDb": [
+      -28.75,
+      -33.46
+     ]
+    },
+    "right": {
+     "file": "audio/aud/k-bm_lewis/mr.ogg",
+     "durS": 35.401,
+     "peakDb": -8.34,
+     "levelDb": [
+      -33.52,
+      -28.84
+     ]
+    }
+   }
+  },
+  {
+   "voice": {
+    "slug": "p-alba",
+    "id": "piper:en_GB-alba-medium",
+    "engine": "piper",
+    "sex": "F",
+    "accent": "Scottish",
+    "licence": "CC BY 4.0 (Alba, Edinburgh DataShare)",
+    "grade": "medium",
+    "roles": [
+     "train"
+    ],
+    "note": "",
+    "speed": 0.84,
+    "surveyF0": 203.0,
+    "f0Band": "mid",
+    "f0": {
+     "median": 203.3,
+     "p10": 171.0,
+     "p90": 263.6,
+     "voiced_frames": 2275
+    }
+   },
+   "sentences": [
+    {
+     "id": "a0",
+     "text": "The baker bought six red cups.",
+     "file": "audio/aud/p-alba/s0.ogg",
+     "durS": 2.309,
+     "peakDb": -15.76,
+     "levelDb": [
+      -31.87,
+      -31.56
+     ]
+    },
+    {
+     "id": "a1",
+     "text": "The pilot washed nine old hats.",
+     "file": "audio/aud/p-alba/s1.ogg",
+     "durS": 2.683,
+     "peakDb": -16.21,
+     "levelDb": [
+      -32.05,
+      -31.71
+     ]
+    },
+    {
+     "id": "a2",
+     "text": "The nurse carried two blue kites.",
+     "file": "audio/aud/p-alba/s2.ogg",
+     "durS": 2.199,
+     "peakDb": -17.76,
+     "levelDb": [
+      -31.88,
+      -31.58
+     ]
+    },
+    {
+     "id": "a3",
+     "text": "The sailor dropped twelve new bells.",
+     "file": "audio/aud/p-alba/s3.ogg",
+     "durS": 2.52,
+     "peakDb": -18.52,
+     "levelDb": [
+      -31.81,
+      -31.53
+     ]
+    }
+   ],
+   "maskers": {
+    "left": {
+     "file": "audio/aud/p-alba/ml.ogg",
+     "durS": 53.264,
+     "peakDb": -10.98,
+     "levelDb": [
+      -28.73,
+      -33.13
+     ]
+    },
+    "right": {
+     "file": "audio/aud/p-alba/mr.ogg",
+     "durS": 36.64,
+     "peakDb": -9.69,
+     "levelDb": [
+      -33.03,
+      -28.67
+     ]
+    }
+   }
+  },
+  {
+   "voice": {
+    "slug": "p-bryce",
+    "id": "piper:en_US-bryce-medium",
+    "engine": "piper",
+    "sex": "M",
+    "accent": "US",
+    "licence": "Public domain",
+    "grade": "medium",
+    "roles": [
+     "train"
+    ],
+    "note": "",
+    "speed": 1.1,
+    "surveyF0": 128.0,
+    "f0Band": "mid",
+    "f0": {
+     "median": 127.5,
+     "p10": 101.4,
+     "p90": 161.5,
+     "voiced_frames": 2685
+    }
+   },
+   "sentences": [
+    {
+     "id": "a0",
+     "text": "The baker bought six red cups.",
+     "file": "audio/aud/p-bryce/s0.ogg",
+     "durS": 2.384,
+     "peakDb": -14.96,
+     "levelDb": [
+      -32.01,
+      -31.75
+     ]
+    },
+    {
+     "id": "a1",
+     "text": "The pilot washed nine old hats.",
+     "file": "audio/aud/p-bryce/s1.ogg",
+     "durS": 2.708,
+     "peakDb": -10.59,
+     "levelDb": [
+      -32.09,
+      -31.74
+     ]
+    },
+    {
+     "id": "a2",
+     "text": "The nurse carried two blue kites.",
+     "file": "audio/aud/p-bryce/s2.ogg",
+     "durS": 2.328,
+     "peakDb": -16.15,
+     "levelDb": [
+      -31.89,
+      -31.59
+     ]
+    },
+    {
+     "id": "a3",
+     "text": "The sailor dropped twelve new bells.",
+     "file": "audio/aud/p-bryce/s3.ogg",
+     "durS": 2.618,
+     "peakDb": -14.59,
+     "levelDb": [
+      -32.05,
+      -31.83
+     ]
+    }
+   ],
+   "maskers": {
+    "left": {
+     "file": "audio/aud/p-bryce/ml.ogg",
+     "durS": 54.207,
+     "peakDb": -6.82,
+     "levelDb": [
+      -28.41,
+      -33.62
+     ]
+    },
+    "right": {
+     "file": "audio/aud/p-bryce/mr.ogg",
+     "durS": 37.995,
+     "peakDb": -6.29,
+     "levelDb": [
+      -33.86,
+      -28.17
+     ]
+    }
+   }
+  },
+  {
+   "voice": {
+    "slug": "p-john",
+    "id": "piper:en_US-john-medium",
+    "engine": "piper",
+    "sex": "M",
+    "accent": "US",
+    "licence": "Public domain (LibriVox)",
+    "grade": "medium",
+    "roles": [
+     "train"
+    ],
+    "note": "",
+    "speed": 1.0,
+    "surveyF0": 111.7,
+    "f0Band": "mid",
+    "f0": {
+     "median": 110.8,
+     "p10": 83.5,
+     "p90": 145.1,
+     "voiced_frames": 2492
+    }
+   },
+   "sentences": [
+    {
+     "id": "a0",
+     "text": "The baker bought six red cups.",
+     "file": "audio/aud/p-john/s0.ogg",
+     "durS": 1.827,
+     "peakDb": -12.47,
+     "levelDb": [
+      -32.17,
+      -31.79
+     ]
+    },
+    {
+     "id": "a1",
+     "text": "The pilot washed nine old hats.",
+     "file": "audio/aud/p-john/s1.ogg",
+     "durS": 2.442,
+     "peakDb": -12.93,
+     "levelDb": [
+      -32.38,
+      -32.01
+     ]
+    },
+    {
+     "id": "a2",
+     "text": "The nurse carried two blue kites.",
+     "file": "audio/aud/p-john/s2.ogg",
+     "durS": 2.189,
+     "peakDb": -16.21,
+     "levelDb": [
+      -31.81,
+      -31.53
+     ]
+    },
+    {
+     "id": "a3",
+     "text": "The sailor dropped twelve new bells.",
+     "file": "audio/aud/p-john/s3.ogg",
+     "durS": 2.125,
+     "peakDb": -13.1,
+     "levelDb": [
+      -32.36,
+      -31.99
+     ]
+    }
+   ],
+   "maskers": {
+    "left": {
+     "file": "audio/aud/p-john/ml.ogg",
+     "durS": 52.412,
+     "peakDb": -9.43,
+     "levelDb": [
+      -28.47,
+      -33.78
+     ]
+    },
+    "right": {
+     "file": "audio/aud/p-john/mr.ogg",
+     "durS": 34.719,
+     "peakDb": -9.51,
+     "levelDb": [
+      -34.09,
+      -28.35
+     ]
+    }
+   }
+  },
+  {
+   "voice": {
+    "slug": "p-kristin",
+    "id": "piper:en_US-kristin-medium",
+    "engine": "piper",
+    "sex": "F",
+    "accent": "US",
+    "licence": "Public domain (LibriVox)",
+    "grade": "medium",
+    "roles": [
+     "train"
+    ],
+    "note": "",
+    "speed": 0.93,
+    "surveyF0": 151.1,
+    "f0Band": "low",
+    "f0": {
+     "median": 153.4,
+     "p10": 131.2,
+     "p90": 192.5,
+     "voiced_frames": 2494
+    }
+   },
+   "sentences": [
+    {
+     "id": "a0",
+     "text": "The baker bought six red cups.",
+     "file": "audio/aud/p-kristin/s0.ogg",
+     "durS": 1.882,
+     "peakDb": -16.26,
+     "levelDb": [
+      -32.15,
+      -32.21
+     ]
+    },
+    {
+     "id": "a1",
+     "text": "The pilot washed nine old hats.",
+     "file": "audio/aud/p-kristin/s1.ogg",
+     "durS": 2.502,
+     "peakDb": -17.48,
+     "levelDb": [
+      -32.11,
+      -31.89
+     ]
+    },
+    {
+     "id": "a2",
+     "text": "The nurse carried two blue kites.",
+     "file": "audio/aud/p-kristin/s2.ogg",
+     "durS": 2.163,
+     "peakDb": -21.48,
+     "levelDb": [
+      -32.02,
+      -31.74
+     ]
+    },
+    {
+     "id": "a3",
+     "text": "The sailor dropped twelve new bells.",
+     "file": "audio/aud/p-kristin/s3.ogg",
+     "durS": 2.088,
+     "peakDb": -20.43,
+     "levelDb": [
+      -32.05,
+      -31.75
+     ]
+    }
+   ],
+   "maskers": {
+    "left": {
+     "file": "audio/aud/p-kristin/ml.ogg",
+     "durS": 49.27,
+     "peakDb": -9.49,
+     "levelDb": [
+      -28.59,
+      -33.83
+     ]
+    },
+    "right": {
+     "file": "audio/aud/p-kristin/mr.ogg",
+     "durS": 36.32,
+     "peakDb": -7.77,
+     "levelDb": [
+      -34.19,
+      -28.4
+     ]
+    }
+   }
+  },
+  {
+   "voice": {
+    "slug": "p-norman",
+    "id": "piper:en_US-norman-medium",
+    "engine": "piper",
+    "sex": "M",
+    "accent": "US",
+    "licence": "Public domain (LibriVox)",
+    "grade": "medium",
+    "roles": [
+     "train"
+    ],
+    "note": "",
+    "speed": 0.83,
+    "surveyF0": 98.1,
+    "f0Band": "low",
+    "f0": {
+     "median": 103.1,
+     "p10": 81.8,
+     "p90": 133.5,
+     "voiced_frames": 2309
+    }
+   },
+   "sentences": [
+    {
+     "id": "a0",
+     "text": "The baker bought six red cups.",
+     "file": "audio/aud/p-norman/s0.ogg",
+     "durS": 1.796,
+     "peakDb": -11.17,
+     "levelDb": [
+      -31.73,
+      -31.38
+     ]
+    },
+    {
+     "id": "a1",
+     "text": "The pilot washed nine old hats.",
+     "file": "audio/aud/p-norman/s1.ogg",
+     "durS": 2.302,
+     "peakDb": -12.21,
+     "levelDb": [
+      -32.01,
+      -31.71
+     ]
+    },
+    {
+     "id": "a2",
+     "text": "The nurse carried two blue kites.",
+     "file": "audio/aud/p-norman/s2.ogg",
+     "durS": 2.324,
+     "peakDb": -14.02,
+     "levelDb": [
+      -31.94,
+      -31.57
+     ]
+    },
+    {
+     "id": "a3",
+     "text": "The sailor dropped twelve new bells.",
+     "file": "audio/aud/p-norman/s3.ogg",
+     "durS": 2.256,
+     "peakDb": -14.22,
+     "levelDb": [
+      -32.0,
+      -31.64
+     ]
+    }
+   ],
+   "maskers": {
+    "left": {
+     "file": "audio/aud/p-norman/ml.ogg",
+     "durS": 47.383,
+     "peakDb": -10.23,
+     "levelDb": [
+      -28.64,
+      -33.44
+     ]
+    },
+    "right": {
+     "file": "audio/aud/p-norman/mr.ogg",
+     "durS": 34.608,
+     "peakDb": -10.18,
+     "levelDb": [
+      -33.55,
+      -28.63
+     ]
+    }
+   }
+  },
+  {
+   "voice": {
+    "slug": "p-northern_english_male",
+    "id": "piper:en_GB-northern_english_male-medium",
+    "engine": "piper",
+    "sex": "M",
+    "accent": "Northern English",
+    "licence": "CC BY-SA 4.0",
+    "grade": "medium",
+    "roles": [
+     "train"
+    ],
+    "note": "",
+    "speed": 0.7,
+    "surveyF0": 98.7,
+    "f0Band": "low",
+    "f0": {
+     "median": 106.3,
+     "p10": 91.3,
+     "p90": 134.4,
+     "voiced_frames": 2011
+    }
+   },
+   "sentences": [
+    {
+     "id": "a0",
+     "text": "The baker bought six red cups.",
+     "file": "audio/aud/p-northern_english_male/s0.ogg",
+     "durS": 2.725,
+     "peakDb": -17.7,
+     "levelDb": [
+      -31.99,
+      -31.64
+     ]
+    },
+    {
+     "id": "a1",
+     "text": "The pilot washed nine old hats.",
+     "file": "audio/aud/p-northern_english_male/s1.ogg",
+     "durS": 2.103,
+     "peakDb": -14.63,
+     "levelDb": [
+      -32.16,
+      -31.81
+     ]
+    },
+    {
+     "id": "a2",
+     "text": "The nurse carried two blue kites.",
+     "file": "audio/aud/p-northern_english_male/s2.ogg",
+     "durS": 2.049,
+     "peakDb": -15.81,
+     "levelDb": [
+      -31.99,
+      -31.64
+     ]
+    },
+    {
+     "id": "a3",
+     "text": "The sailor dropped twelve new bells.",
+     "file": "audio/aud/p-northern_english_male/s3.ogg",
+     "durS": 2.058,
+     "peakDb": -15.68,
+     "levelDb": [
+      -32.01,
+      -31.66
+     ]
+    }
+   ],
+   "maskers": {
+    "left": {
+     "file": "audio/aud/p-northern_english_male/ml.ogg",
+     "durS": 46.49,
+     "peakDb": -7.62,
+     "levelDb": [
+      -28.35,
+      -33.48
+     ]
+    },
+    "right": {
+     "file": "audio/aud/p-northern_english_male/mr.ogg",
+     "durS": 32.569,
+     "peakDb": -9.19,
+     "levelDb": [
+      -33.66,
+      -28.48
+     ]
+    }
+   }
+  },
+  {
+   "voice": {
+    "slug": "p-vctk-p240",
+    "id": "piper:en_GB-vctk-medium#p240",
+    "engine": "piper",
+    "sex": "F",
+    "accent": "British Isles",
+    "licence": "CC BY 4.0 (Piper en_GB-vctk-medium; VCTK corpus, CSTR Edinburgh)",
+    "grade": "medium",
+    "roles": [
+     "train"
+    ],
+    "note": "High-pitch female",
+    "speed": 0.77,
+    "surveyF0": 227.8,
+    "f0Band": "high",
+    "f0": {
+     "median": 230.4,
+     "p10": 207.3,
+     "p90": 260.3,
+     "voiced_frames": 2181
+    }
+   },
+   "sentences": [
+    {
+     "id": "a0",
+     "text": "The baker bought six red cups.",
+     "file": "audio/aud/p-vctk-p240/s0.ogg",
+     "durS": 2.583,
+     "peakDb": -13.72,
+     "levelDb": [
+      -32.05,
+      -31.68
+     ]
+    },
+    {
+     "id": "a1",
+     "text": "The pilot washed nine old hats.",
+     "file": "audio/aud/p-vctk-p240/s1.ogg",
+     "durS": 2.443,
+     "peakDb": -12.42,
+     "levelDb": [
+      -32.4,
+      -31.9
+     ]
+    },
+    {
+     "id": "a2",
+     "text": "The nurse carried two blue kites.",
+     "file": "audio/aud/p-vctk-p240/s2.ogg",
+     "durS": 2.56,
+     "peakDb": -12.35,
+     "levelDb": [
+      -32.22,
+      -31.85
+     ]
+    },
+    {
+     "id": "a3",
+     "text": "The sailor dropped twelve new bells.",
+     "file": "audio/aud/p-vctk-p240/s3.ogg",
+     "durS": 2.687,
+     "peakDb": -14.1,
+     "levelDb": [
+      -32.07,
+      -31.71
+     ]
+    }
+   ],
+   "maskers": {
+    "left": {
+     "file": "audio/aud/p-vctk-p240/ml.ogg",
+     "durS": 50.977,
+     "peakDb": -8.67,
+     "levelDb": [
+      -28.27,
+      -33.79
+     ]
+    },
+    "right": {
+     "file": "audio/aud/p-vctk-p240/mr.ogg",
+     "durS": 34.507,
+     "peakDb": -9.97,
+     "levelDb": [
+      -34.05,
+      -28.3
+     ]
+    }
+   }
+  },
+  {
+   "voice": {
+    "slug": "p-vctk-p310",
+    "id": "piper:en_GB-vctk-medium#p310",
+    "engine": "piper",
+    "sex": "F",
+    "accent": "British Isles",
+    "licence": "CC BY 4.0 (Piper en_GB-vctk-medium; VCTK corpus, CSTR Edinburgh)",
+    "grade": "medium",
+    "roles": [
+     "train"
+    ],
+    "note": "High-pitch female",
+    "speed": 0.79,
+    "surveyF0": 239.9,
+    "f0Band": "high",
+    "f0": {
+     "median": 240.6,
+     "p10": 217.9,
+     "p90": 267.3,
+     "voiced_frames": 2158
+    }
+   },
+   "sentences": [
+    {
+     "id": "a0",
+     "text": "The baker bought six red cups.",
+     "file": "audio/aud/p-vctk-p310/s0.ogg",
+     "durS": 2.734,
+     "peakDb": -13.89,
+     "levelDb": [
+      -31.9,
+      -31.43
+     ]
+    },
+    {
+     "id": "a1",
+     "text": "The pilot washed nine old hats.",
+     "file": "audio/aud/p-vctk-p310/s1.ogg",
+     "durS": 2.571,
+     "peakDb": -13.91,
+     "levelDb": [
+      -32.51,
+      -31.87
+     ]
+    },
+    {
+     "id": "a2",
+     "text": "The nurse carried two blue kites.",
+     "file": "audio/aud/p-vctk-p310/s2.ogg",
+     "durS": 2.501,
+     "peakDb": -14.87,
+     "levelDb": [
+      -32.13,
+      -31.75
+     ]
+    },
+    {
+     "id": "a3",
+     "text": "The sailor dropped twelve new bells.",
+     "file": "audio/aud/p-vctk-p310/s3.ogg",
+     "durS": 2.687,
+     "peakDb": -16.94,
+     "levelDb": [
+      -32.28,
+      -31.89
+     ]
+    }
+   ],
+   "maskers": {
+    "left": {
+     "file": "audio/aud/p-vctk-p310/ml.ogg",
+     "durS": 50.791,
+     "peakDb": -10.33,
+     "levelDb": [
+      -28.19,
+      -33.94
+     ]
+    },
+    "right": {
+     "file": "audio/aud/p-vctk-p310/mr.ogg",
+     "durS": 35.645,
+     "peakDb": -9.82,
+     "levelDb": [
+      -34.44,
+      -28.2
+     ]
+    }
+   }
+  },
+  {
+   "voice": {
+    "slug": "p-vctk-p326",
+    "id": "piper:en_GB-vctk-medium#p326",
+    "engine": "piper",
+    "sex": "M",
+    "accent": "Australian",
+    "licence": "CC BY 4.0 (Piper en_GB-vctk-medium; VCTK corpus, CSTR Edinburgh)",
+    "grade": "medium",
+    "roles": [
+     "train"
+    ],
+    "note": "Australian speaker (Sydney); British phonemes",
+    "speed": 0.74,
+    "surveyF0": 78.9,
+    "f0Band": "low",
+    "f0": {
+     "median": 80.3,
+     "p10": 75.5,
+     "p90": 85.8,
+     "voiced_frames": 2276
+    }
+   },
+   "sentences": [
+    {
+     "id": "a0",
+     "text": "The baker bought six red cups.",
+     "file": "audio/aud/p-vctk-p326/s0.ogg",
+     "durS": 2.606,
+     "peakDb": -11.62,
+     "levelDb": [
+      -31.84,
+      -31.45
+     ]
+    },
+    {
+     "id": "a1",
+     "text": "The pilot washed nine old hats.",
+     "file": "audio/aud/p-vctk-p326/s1.ogg",
+     "durS": 2.351,
+     "peakDb": -12.16,
+     "levelDb": [
+      -32.51,
+      -32.1
+     ]
+    },
+    {
+     "id": "a2",
+     "text": "The nurse carried two blue kites.",
+     "file": "audio/aud/p-vctk-p326/s2.ogg",
+     "durS": 2.339,
+     "peakDb": -14.46,
+     "levelDb": [
+      -31.99,
+      -31.61
+     ]
+    },
+    {
+     "id": "a3",
+     "text": "The sailor dropped twelve new bells.",
+     "file": "audio/aud/p-vctk-p326/s3.ogg",
+     "durS": 2.525,
+     "peakDb": -15.05,
+     "levelDb": [
+      -31.82,
+      -31.45
+     ]
+    }
+   ],
+   "maskers": {
+    "left": {
+     "file": "audio/aud/p-vctk-p326/ml.ogg",
+     "durS": 49.084,
+     "peakDb": -8.1,
+     "levelDb": [
+      -28.59,
+      -33.5
+     ]
+    },
+    "right": {
+     "file": "audio/aud/p-vctk-p326/mr.ogg",
+     "durS": 34.728,
+     "peakDb": -7.88,
+     "levelDb": [
+      -33.87,
+      -28.55
+     ]
+    }
+   }
+  },
+  {
+   "voice": {
+    "slug": "p-vctk-p335",
+    "id": "piper:en_GB-vctk-medium#p335",
+    "engine": "piper",
+    "sex": "F",
+    "accent": "New Zealand",
+    "licence": "CC BY 4.0 (Piper en_GB-vctk-medium; VCTK corpus, CSTR Edinburgh)",
+    "grade": "medium",
+    "roles": [
+     "train"
+    ],
+    "note": "NZ speaker; British phonemes",
+    "speed": 0.93,
+    "surveyF0": 203.8,
+    "f0Band": "mid",
+    "f0": {
+     "median": 205.4,
+     "p10": 182.9,
+     "p90": 235.5,
+     "voiced_frames": 2358
+    }
+   },
+   "sentences": [
+    {
+     "id": "a0",
+     "text": "The baker bought six red cups.",
+     "file": "audio/aud/p-vctk-p335/s0.ogg",
+     "durS": 2.49,
+     "peakDb": -14.3,
+     "levelDb": [
+      -31.83,
+      -31.4
+     ]
+    },
+    {
+     "id": "a1",
+     "text": "The pilot washed nine old hats.",
+     "file": "audio/aud/p-vctk-p335/s1.ogg",
+     "durS": 2.443,
+     "peakDb": -14.46,
+     "levelDb": [
+      -32.85,
+      -32.47
+     ]
+    },
+    {
+     "id": "a2",
+     "text": "The nurse carried two blue kites.",
+     "file": "audio/aud/p-vctk-p335/s2.ogg",
+     "durS": 2.223,
+     "peakDb": -14.75,
+     "levelDb": [
+      -31.89,
+      -31.49
+     ]
+    },
+    {
+     "id": "a3",
+     "text": "The sailor dropped twelve new bells.",
+     "file": "audio/aud/p-vctk-p335/s3.ogg",
+     "durS": 2.49,
+     "peakDb": -16.08,
+     "levelDb": [
+      -32.36,
+      -31.98
+     ]
+    }
+   ],
+   "maskers": {
+    "left": {
+     "file": "audio/aud/p-vctk-p335/ml.ogg",
+     "durS": 52.346,
+     "peakDb": -11.21,
+     "levelDb": [
+      -28.59,
+      -33.76
+     ]
+    },
+    "right": {
+     "file": "audio/aud/p-vctk-p335/mr.ogg",
+     "durS": 37.178,
+     "peakDb": -12.19,
+     "levelDb": [
+      -33.97,
+      -28.64
+     ]
+    }
+   }
+  }
+ ]
+}
