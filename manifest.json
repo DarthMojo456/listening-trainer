@@ -1,6 +1,6 @@
 {
  "format": "slt-assets",
- "version": "20261212",
+ "version": "20261213",
  "sampleRate": 48000,
  "refDryDb": -32.0,
  "hrir": "SADIE II D2 (KEMAR), 48 kHz, 256 taps, Apache-2.0",
@@ -69257,12 +69257,25 @@
      "object": "pens"
     },
     "file": "audio/c/s/c000.ogg",
-    "durS": 1.743,
-    "peakDb": -12.11,
+    "durS": 1.747,
+    "peakDb": -14.28,
     "levelDb": [
-     -31.91,
-     -31.61
-    ]
+     -31.83,
+     -31.56
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -3.7,
+      -3.7,
+      -0.3,
+      0.3,
+      0.3,
+      3.5
+     ],
+     "keywordSpreadBeforeDb": 7.3,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c001",
@@ -69274,12 +69287,25 @@
      "object": "lamps"
     },
     "file": "audio/c/s/c001.ogg",
-    "durS": 1.663,
-    "peakDb": -12.85,
+    "durS": 1.669,
+    "peakDb": -16.67,
     "levelDb": [
-     -31.69,
-     -31.43
-    ]
+     -31.77,
+     -31.51
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -5.5,
+      -5.5,
+      0.1,
+      -0.1,
+      -0.1,
+      2.9
+     ],
+     "keywordSpreadBeforeDb": 8.3,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c002",
@@ -69291,12 +69317,25 @@
      "object": "gloves"
     },
     "file": "audio/c/s/c002.ogg",
-    "durS": 1.723,
-    "peakDb": -13.57,
+    "durS": 1.725,
+    "peakDb": -16.64,
     "levelDb": [
-     -31.91,
+     -31.87,
      -31.6
-    ]
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -4.2,
+      -4.2,
+      -0.9,
+      0.9,
+      0.9,
+      3.7
+     ],
+     "keywordSpreadBeforeDb": 7.9,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c003",
@@ -69308,12 +69347,25 @@
      "object": "mugs"
     },
     "file": "audio/c/s/c003.ogg",
-    "durS": 1.676,
-    "peakDb": -12.3,
+    "durS": 1.677,
+    "peakDb": -14.22,
     "levelDb": [
-     -31.85,
-     -31.54
-    ]
+     -31.95,
+     -31.66
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -3.5,
+      -3.5,
+      0.5,
+      -0.5,
+      -0.5,
+      0.7
+     ],
+     "keywordSpreadBeforeDb": 4.2,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c004",
@@ -69325,12 +69377,25 @@
      "object": "socks"
     },
     "file": "audio/c/s/c004.ogg",
-    "durS": 1.658,
-    "peakDb": -12.68,
+    "durS": 1.666,
+    "peakDb": -14.73,
     "levelDb": [
-     -31.82,
-     -31.51
-    ]
+     -31.93,
+     -31.66
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -2.5,
+      -2.5,
+      -1.2,
+      1.2,
+      1.2,
+      6.8
+     ],
+     "keywordSpreadBeforeDb": 9.2,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c005",
@@ -69342,12 +69407,25 @@
      "object": "gloves"
     },
     "file": "audio/c/s/c005.ogg",
-    "durS": 1.75,
-    "peakDb": -13.99,
+    "durS": 1.753,
+    "peakDb": -16.6,
     "levelDb": [
-     -31.79,
-     -31.53
-    ]
+     -31.8,
+     -31.52
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -4.2,
+      -4.2,
+      0.8,
+      -0.8,
+      -0.8,
+      3.0
+     ],
+     "keywordSpreadBeforeDb": 7.2,
+     "keywordSpreadAfterDb": 0.2
+    }
    },
    {
     "id": "c006",
@@ -69360,11 +69438,24 @@
     },
     "file": "audio/c/s/c006.ogg",
     "durS": 1.73,
-    "peakDb": -13.77,
+    "peakDb": -16.52,
     "levelDb": [
-     -31.85,
-     -31.55
-    ]
+     -31.89,
+     -31.6
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -5.2,
+      -5.2,
+      0.9,
+      -0.9,
+      -0.9,
+      0.9
+     ],
+     "keywordSpreadBeforeDb": 6.1,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c007",
@@ -69376,12 +69467,25 @@
      "object": "drums"
     },
     "file": "audio/c/s/c007.ogg",
-    "durS": 1.794,
-    "peakDb": -13.9,
+    "durS": 1.799,
+    "peakDb": -16.97,
     "levelDb": [
-     -31.85,
-     -31.55
-    ]
+     -31.88,
+     -31.6
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -3.8,
+      -3.8,
+      0.7,
+      -0.7,
+      -0.7,
+      3.7
+     ],
+     "keywordSpreadBeforeDb": 7.5,
+     "keywordSpreadAfterDb": 0.1
+    }
    },
    {
     "id": "c008",
@@ -69393,12 +69497,25 @@
      "object": "plates"
     },
     "file": "audio/c/s/c008.ogg",
-    "durS": 1.672,
-    "peakDb": -13.41,
+    "durS": 1.677,
+    "peakDb": -15.6,
     "levelDb": [
-     -32.03,
-     -31.67
-    ]
+     -32.0,
+     -31.74
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -2.7,
+      -2.7,
+      -2.8,
+      2.7,
+      2.7,
+      6.9
+     ],
+     "keywordSpreadBeforeDb": 9.8,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c009",
@@ -69410,12 +69527,25 @@
      "object": "lamps"
     },
     "file": "audio/c/s/c009.ogg",
-    "durS": 1.678,
-    "peakDb": -14.22,
+    "durS": 1.689,
+    "peakDb": -17.13,
     "levelDb": [
-     -31.8,
-     -31.54
-    ]
+     -31.91,
+     -31.63
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -4.1,
+      -4.1,
+      -1.4,
+      1.4,
+      1.4,
+      4.4
+     ],
+     "keywordSpreadBeforeDb": 8.4,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c010",
@@ -69427,12 +69557,25 @@
      "object": "bags"
     },
     "file": "audio/c/s/c010.ogg",
-    "durS": 1.701,
-    "peakDb": -14.21,
+    "durS": 1.705,
+    "peakDb": -14.82,
     "levelDb": [
-     -31.87,
-     -31.58
-    ]
+     -31.91,
+     -31.65
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -3.0,
+      -3.0,
+      -1.7,
+      1.7,
+      1.7,
+      7.5
+     ],
+     "keywordSpreadBeforeDb": 10.5,
+     "keywordSpreadAfterDb": 0.1
+    }
    },
    {
     "id": "c011",
@@ -69444,12 +69587,25 @@
      "object": "socks"
     },
     "file": "audio/c/s/c011.ogg",
-    "durS": 1.694,
-    "peakDb": -13.6,
+    "durS": 1.706,
+    "peakDb": -15.64,
     "levelDb": [
-     -31.8,
-     -31.5
-    ]
+     -31.94,
+     -31.74
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -4.5,
+      -4.5,
+      0.8,
+      -0.8,
+      -0.8,
+      6.4
+     ],
+     "keywordSpreadBeforeDb": 10.8,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c012",
@@ -69461,12 +69617,25 @@
      "object": "mugs"
     },
     "file": "audio/c/s/c012.ogg",
-    "durS": 1.644,
-    "peakDb": -14.18,
+    "durS": 1.648,
+    "peakDb": -16.81,
     "levelDb": [
-     -31.86,
-     -31.56
-    ]
+     -31.84,
+     -31.55
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -6.2,
+      -6.2,
+      0.6,
+      -0.1,
+      -0.1,
+      0.1
+     ],
+     "keywordSpreadBeforeDb": 6.8,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c013",
@@ -69478,12 +69647,25 @@
      "object": "bags"
     },
     "file": "audio/c/s/c013.ogg",
-    "durS": 1.752,
-    "peakDb": -13.66,
+    "durS": 1.755,
+    "peakDb": -15.62,
     "levelDb": [
-     -31.94,
+     -31.9,
      -31.61
-    ]
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -2.5,
+      -2.5,
+      -0.3,
+      0.3,
+      0.3,
+      5.0
+     ],
+     "keywordSpreadBeforeDb": 7.5,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c014",
@@ -69495,12 +69677,25 @@
      "object": "plates"
     },
     "file": "audio/c/s/c014.ogg",
-    "durS": 1.772,
-    "peakDb": -12.13,
+    "durS": 1.776,
+    "peakDb": -13.68,
     "levelDb": [
-     -31.87,
+     -31.85,
      -31.59
-    ]
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -3.3,
+      -3.3,
+      -0.7,
+      0.7,
+      0.7,
+      4.3
+     ],
+     "keywordSpreadBeforeDb": 7.6,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c015",
@@ -69512,12 +69707,25 @@
      "object": "lamps"
     },
     "file": "audio/c/s/c015.ogg",
-    "durS": 1.753,
-    "peakDb": -13.7,
+    "durS": 1.762,
+    "peakDb": -16.83,
     "levelDb": [
-     -31.68,
-     -31.42
-    ]
+     -31.74,
+     -31.49
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -3.5,
+      -3.5,
+      -1.5,
+      1.5,
+      1.5,
+      6.0
+     ],
+     "keywordSpreadBeforeDb": 9.5,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c016",
@@ -69529,12 +69737,25 @@
      "object": "keys"
     },
     "file": "audio/c/s/c016.ogg",
-    "durS": 1.834,
-    "peakDb": -14.54,
+    "durS": 1.839,
+    "peakDb": -14.96,
     "levelDb": [
-     -31.8,
-     -31.5
-    ]
+     -31.83,
+     -31.57
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -2.4,
+      -2.4,
+      -3.5,
+      2.4,
+      2.4,
+      6.1
+     ],
+     "keywordSpreadBeforeDb": 9.6,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c017",
@@ -69546,12 +69767,25 @@
      "object": "socks"
     },
     "file": "audio/c/s/c017.ogg",
-    "durS": 1.724,
-    "peakDb": -12.31,
+    "durS": 1.735,
+    "peakDb": -14.91,
     "levelDb": [
-     -31.92,
-     -31.61
-    ]
+     -31.96,
+     -31.67
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -4.6,
+      -4.6,
+      -1.8,
+      1.8,
+      1.8,
+      6.1
+     ],
+     "keywordSpreadBeforeDb": 10.7,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c018",
@@ -69563,12 +69797,25 @@
      "object": "books"
     },
     "file": "audio/c/s/c018.ogg",
-    "durS": 1.68,
-    "peakDb": -13.8,
+    "durS": 1.687,
+    "peakDb": -16.53,
     "levelDb": [
-     -31.85,
-     -31.55
-    ]
+     -31.93,
+     -31.66
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -3.6,
+      -3.6,
+      -1.4,
+      1.4,
+      1.4,
+      7.3
+     ],
+     "keywordSpreadBeforeDb": 10.8,
+     "keywordSpreadAfterDb": 0.1
+    }
    },
    {
     "id": "c019",
@@ -69580,12 +69827,25 @@
      "object": "books"
     },
     "file": "audio/c/s/c019.ogg",
-    "durS": 1.853,
-    "peakDb": -15.98,
+    "durS": 1.857,
+    "peakDb": -15.09,
     "levelDb": [
-     -31.81,
-     -31.54
-    ]
+     -31.88,
+     -31.62
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -2.1,
+      -2.1,
+      -5.5,
+      2.1,
+      2.1,
+      4.7
+     ],
+     "keywordSpreadBeforeDb": 10.2,
+     "keywordSpreadAfterDb": 0.1
+    }
    },
    {
     "id": "c020",
@@ -69597,12 +69857,25 @@
      "object": "keys"
     },
     "file": "audio/c/s/c020.ogg",
-    "durS": 1.613,
-    "peakDb": -12.45,
+    "durS": 1.621,
+    "peakDb": -15.37,
     "levelDb": [
-     -31.83,
-     -31.54
-    ]
+     -31.91,
+     -31.66
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -4.3,
+      -4.3,
+      -2.2,
+      2.2,
+      2.2,
+      5.3
+     ],
+     "keywordSpreadBeforeDb": 9.6,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c021",
@@ -69614,12 +69887,25 @@
      "object": "mugs"
     },
     "file": "audio/c/s/c021.ogg",
-    "durS": 1.823,
-    "peakDb": -14.79,
+    "durS": 1.824,
+    "peakDb": -15.33,
     "levelDb": [
-     -31.82,
-     -31.58
-    ]
+     -31.87,
+     -31.59
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -2.3,
+      -2.3,
+      -3.1,
+      2.3,
+      2.3,
+      2.4
+     ],
+     "keywordSpreadBeforeDb": 5.5,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c022",
@@ -69631,12 +69917,25 @@
      "object": "plates"
     },
     "file": "audio/c/s/c022.ogg",
-    "durS": 1.586,
-    "peakDb": -14.16,
+    "durS": 1.591,
+    "peakDb": -16.7,
     "levelDb": [
-     -31.96,
+     -31.85,
      -31.67
-    ]
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -5.7,
+      -5.7,
+      -0.4,
+      0.4,
+      0.4,
+      4.3
+     ],
+     "keywordSpreadBeforeDb": 10.0,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c023",
@@ -69648,12 +69947,25 @@
      "object": "lamps"
     },
     "file": "audio/c/s/c023.ogg",
-    "durS": 1.638,
-    "peakDb": -13.19,
+    "durS": 1.644,
+    "peakDb": -15.45,
     "levelDb": [
-     -31.73,
-     -31.45
-    ]
+     -31.79,
+     -31.48
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -2.0,
+      -2.0,
+      -2.8,
+      2.0,
+      2.0,
+      6.9
+     ],
+     "keywordSpreadBeforeDb": 9.7,
+     "keywordSpreadAfterDb": 0.1
+    }
    },
    {
     "id": "c024",
@@ -69665,12 +69977,25 @@
      "object": "lamps"
     },
     "file": "audio/c/s/c024.ogg",
-    "durS": 1.572,
-    "peakDb": -13.51,
+    "durS": 1.578,
+    "peakDb": -15.99,
     "levelDb": [
-     -31.8,
-     -31.53
-    ]
+     -31.85,
+     -31.58
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -4.0,
+      -4.0,
+      1.6,
+      -1.6,
+      -1.6,
+      3.6
+     ],
+     "keywordSpreadBeforeDb": 7.5,
+     "keywordSpreadAfterDb": 0.2
+    }
    },
    {
     "id": "c025",
@@ -69682,12 +70007,25 @@
      "object": "drums"
     },
     "file": "audio/c/s/c025.ogg",
-    "durS": 2.045,
-    "peakDb": -12.46,
+    "durS": 2.047,
+    "peakDb": -15.66,
     "levelDb": [
-     -31.95,
+     -31.91,
      -31.66
-    ]
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -3.3,
+      -3.3,
+      -1.2,
+      1.2,
+      1.2,
+      5.1
+     ],
+     "keywordSpreadBeforeDb": 8.3,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c026",
@@ -69699,12 +70037,25 @@
      "object": "books"
     },
     "file": "audio/c/s/c026.ogg",
-    "durS": 1.7,
-    "peakDb": -12.63,
+    "durS": 1.706,
+    "peakDb": -15.7,
     "levelDb": [
-     -31.85,
-     -31.56
-    ]
+     -31.89,
+     -31.67
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -5.2,
+      -5.2,
+      -0.2,
+      0.2,
+      0.2,
+      5.9
+     ],
+     "keywordSpreadBeforeDb": 11.0,
+     "keywordSpreadAfterDb": 0.1
+    }
    },
    {
     "id": "c027",
@@ -69716,12 +70067,25 @@
      "object": "socks"
     },
     "file": "audio/c/s/c027.ogg",
-    "durS": 1.751,
-    "peakDb": -13.73,
+    "durS": 1.764,
+    "peakDb": -14.68,
     "levelDb": [
-     -31.88,
-     -31.56
-    ]
+     -31.94,
+     -31.68
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -3.6,
+      -3.6,
+      -2.1,
+      2.1,
+      2.1,
+      7.3
+     ],
+     "keywordSpreadBeforeDb": 10.9,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c028",
@@ -69733,12 +70097,25 @@
      "object": "lamps"
     },
     "file": "audio/c/s/c028.ogg",
-    "durS": 1.654,
-    "peakDb": -15.26,
+    "durS": 1.66,
+    "peakDb": -16.87,
     "levelDb": [
-     -31.95,
-     -31.68
-    ]
+     -31.94,
+     -31.67
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -1.0,
+      -1.0,
+      -2.7,
+      1.0,
+      1.0,
+      7.9
+     ],
+     "keywordSpreadBeforeDb": 10.6,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c029",
@@ -69750,12 +70127,25 @@
      "object": "socks"
     },
     "file": "audio/c/s/c029.ogg",
-    "durS": 1.704,
-    "peakDb": -11.76,
+    "durS": 1.712,
+    "peakDb": -15.65,
     "levelDb": [
-     -31.87,
-     -31.57
-    ]
+     -31.92,
+     -31.65
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -5.4,
+      -5.4,
+      -0.8,
+      0.8,
+      0.8,
+      6.1
+     ],
+     "keywordSpreadBeforeDb": 11.6,
+     "keywordSpreadAfterDb": 0.3
+    }
    },
    {
     "id": "c030",
@@ -69767,12 +70157,25 @@
      "object": "mugs"
     },
     "file": "audio/c/s/c030.ogg",
-    "durS": 1.706,
-    "peakDb": -13.08,
+    "durS": 1.708,
+    "peakDb": -15.74,
     "levelDb": [
-     -31.79,
-     -31.49
-    ]
+     -31.84,
+     -31.56
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -5.6,
+      -5.6,
+      -0.1,
+      0.1,
+      0.1,
+      1.0
+     ],
+     "keywordSpreadBeforeDb": 6.5,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c031",
@@ -69784,12 +70187,25 @@
      "object": "gloves"
     },
     "file": "audio/c/s/c031.ogg",
-    "durS": 1.841,
-    "peakDb": -12.68,
+    "durS": 1.847,
+    "peakDb": -14.31,
     "levelDb": [
-     -31.8,
-     -31.5
-    ]
+     -31.86,
+     -31.59
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -2.2,
+      -2.2,
+      -3.7,
+      2.2,
+      2.2,
+      5.3
+     ],
+     "keywordSpreadBeforeDb": 8.9,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c032",
@@ -69801,12 +70217,25 @@
      "object": "plates"
     },
     "file": "audio/c/s/c032.ogg",
-    "durS": 1.743,
-    "peakDb": -12.64,
+    "durS": 1.749,
+    "peakDb": -14.24,
     "levelDb": [
-     -31.8,
+     -31.75,
      -31.49
-    ]
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -2.2,
+      -2.2,
+      0.3,
+      -0.3,
+      -0.3,
+      6.4
+     ],
+     "keywordSpreadBeforeDb": 8.6,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c033",
@@ -69818,12 +70247,25 @@
      "object": "mugs"
     },
     "file": "audio/c/s/c033.ogg",
-    "durS": 1.825,
-    "peakDb": -13.45,
+    "durS": 1.829,
+    "peakDb": -15.44,
     "levelDb": [
-     -31.9,
-     -31.53
-    ]
+     -31.92,
+     -31.63
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -3.1,
+      -3.1,
+      -0.7,
+      0.7,
+      0.7,
+      3.1
+     ],
+     "keywordSpreadBeforeDb": 6.3,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c034",
@@ -69835,12 +70277,25 @@
      "object": "keys"
     },
     "file": "audio/c/s/c034.ogg",
-    "durS": 1.702,
-    "peakDb": -12.18,
+    "durS": 1.703,
+    "peakDb": -14.73,
     "levelDb": [
-     -31.77,
-     -31.54
-    ]
+     -31.75,
+     -31.52
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -4.6,
+      -4.6,
+      -1.8,
+      1.8,
+      1.8,
+      4.3
+     ],
+     "keywordSpreadBeforeDb": 8.9,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c035",
@@ -69852,12 +70307,25 @@
      "object": "plates"
     },
     "file": "audio/c/s/c035.ogg",
-    "durS": 1.768,
-    "peakDb": -12.81,
+    "durS": 1.772,
+    "peakDb": -14.35,
     "levelDb": [
-     -31.87,
-     -31.58
-    ]
+     -31.84,
+     -31.6
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -2.2,
+      -2.2,
+      -2.5,
+      2.2,
+      2.2,
+      5.6
+     ],
+     "keywordSpreadBeforeDb": 8.1,
+     "keywordSpreadAfterDb": 0.1
+    }
    },
    {
     "id": "c036",
@@ -69869,12 +70337,25 @@
      "object": "bags"
     },
     "file": "audio/c/s/c036.ogg",
-    "durS": 2.128,
-    "peakDb": -13.4,
+    "durS": 2.134,
+    "peakDb": -14.72,
     "levelDb": [
-     -31.88,
-     -31.59
-    ]
+     -31.95,
+     -31.69
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -2.9,
+      -2.9,
+      -4.6,
+      2.9,
+      2.9,
+      7.5
+     ],
+     "keywordSpreadBeforeDb": 12.2,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c037",
@@ -69886,12 +70367,25 @@
      "object": "gloves"
     },
     "file": "audio/c/s/c037.ogg",
-    "durS": 1.73,
-    "peakDb": -12.97,
+    "durS": 1.741,
+    "peakDb": -15.34,
     "levelDb": [
-     -31.82,
-     -31.58
-    ]
+     -31.87,
+     -31.63
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -2.3,
+      -2.3,
+      -3.1,
+      2.3,
+      2.3,
+      7.2
+     ],
+     "keywordSpreadBeforeDb": 10.3,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c038",
@@ -69904,11 +70398,24 @@
     },
     "file": "audio/c/s/c038.ogg",
     "durS": 1.722,
-    "peakDb": -14.07,
+    "peakDb": -14.95,
     "levelDb": [
-     -31.76,
-     -31.49
-    ]
+     -31.88,
+     -31.61
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -3.5,
+      -3.5,
+      0.4,
+      -0.4,
+      -0.4,
+      3.8
+     ],
+     "keywordSpreadBeforeDb": 7.2,
+     "keywordSpreadAfterDb": 0.2
+    }
    },
    {
     "id": "c039",
@@ -69920,12 +70427,25 @@
      "object": "books"
     },
     "file": "audio/c/s/c039.ogg",
-    "durS": 1.673,
-    "peakDb": -12.65,
+    "durS": 1.76,
+    "peakDb": -15.57,
     "levelDb": [
-     -31.77,
-     -31.52
-    ]
+     -31.87,
+     -31.66
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -3.9,
+      -3.9,
+      -1.1,
+      1.1,
+      1.1,
+      6.6
+     ],
+     "keywordSpreadBeforeDb": 10.6,
+     "keywordSpreadAfterDb": 0.1
+    }
    },
    {
     "id": "c040",
@@ -69937,12 +70457,25 @@
      "object": "drums"
     },
     "file": "audio/c/s/c040.ogg",
-    "durS": 1.693,
-    "peakDb": -12.49,
+    "durS": 1.695,
+    "peakDb": -14.57,
     "levelDb": [
-     -31.83,
-     -31.58
-    ]
+     -31.91,
+     -31.64
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -2.6,
+      -2.6,
+      -1.8,
+      1.8,
+      1.8,
+      4.0
+     ],
+     "keywordSpreadBeforeDb": 6.6,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c041",
@@ -69954,12 +70487,25 @@
      "object": "socks"
     },
     "file": "audio/c/s/c041.ogg",
-    "durS": 1.696,
-    "peakDb": -13.44,
+    "durS": 1.703,
+    "peakDb": -14.43,
     "levelDb": [
-     -31.79,
-     -31.52
-    ]
+     -31.9,
+     -31.63
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -4.3,
+      -4.3,
+      -0.4,
+      0.4,
+      0.4,
+      6.9
+     ],
+     "keywordSpreadBeforeDb": 11.2,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c042",
@@ -69971,12 +70517,25 @@
      "object": "books"
     },
     "file": "audio/c/s/c042.ogg",
-    "durS": 1.68,
-    "peakDb": -12.68,
+    "durS": 1.684,
+    "peakDb": -14.35,
     "levelDb": [
-     -31.62,
-     -31.4
-    ]
+     -31.91,
+     -31.65
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -4.0,
+      -4.0,
+      -0.1,
+      0.1,
+      0.1,
+      2.3
+     ],
+     "keywordSpreadBeforeDb": 6.3,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c043",
@@ -69988,12 +70547,25 @@
      "object": "drums"
     },
     "file": "audio/c/s/c043.ogg",
-    "durS": 1.789,
-    "peakDb": -13.83,
+    "durS": 1.893,
+    "peakDb": -15.99,
     "levelDb": [
-     -31.85,
-     -31.55
-    ]
+     -31.87,
+     -31.6
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -2.6,
+      -2.6,
+      -2.4,
+      2.4,
+      2.4,
+      4.1
+     ],
+     "keywordSpreadBeforeDb": 6.7,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c044",
@@ -70005,12 +70577,25 @@
      "object": "drums"
     },
     "file": "audio/c/s/c044.ogg",
-    "durS": 1.714,
-    "peakDb": -11.96,
+    "durS": 1.721,
+    "peakDb": -15.25,
     "levelDb": [
-     -31.87,
-     -31.56
-    ]
+     -31.99,
+     -31.65
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -4.5,
+      -4.5,
+      -1.5,
+      1.5,
+      1.5,
+      3.9
+     ],
+     "keywordSpreadBeforeDb": 8.4,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c045",
@@ -70022,12 +70607,25 @@
      "object": "pens"
     },
     "file": "audio/c/s/c045.ogg",
-    "durS": 1.828,
-    "peakDb": -11.6,
+    "durS": 1.834,
+    "peakDb": -14.91,
     "levelDb": [
-     -31.81,
-     -31.51
-    ]
+     -31.88,
+     -31.61
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -5.2,
+      -5.2,
+      -0.2,
+      0.2,
+      0.2,
+      3.8
+     ],
+     "keywordSpreadBeforeDb": 9.0,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c046",
@@ -70039,12 +70637,25 @@
      "object": "keys"
     },
     "file": "audio/c/s/c046.ogg",
-    "durS": 1.653,
-    "peakDb": -14.61,
+    "durS": 1.656,
+    "peakDb": -17.11,
     "levelDb": [
-     -31.79,
-     -31.49
-    ]
+     -31.88,
+     -31.62
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -4.8,
+      -4.8,
+      0.8,
+      -0.8,
+      -0.8,
+      3.3
+     ],
+     "keywordSpreadBeforeDb": 8.2,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c047",
@@ -70056,12 +70667,25 @@
      "object": "plates"
     },
     "file": "audio/c/s/c047.ogg",
-    "durS": 1.775,
-    "peakDb": -14.28,
+    "durS": 1.778,
+    "peakDb": -15.46,
     "levelDb": [
      -31.98,
-     -31.67
-    ]
+     -31.72
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -2.2,
+      -2.2,
+      -5.0,
+      2.2,
+      2.2,
+      4.6
+     ],
+     "keywordSpreadBeforeDb": 9.5,
+     "keywordSpreadAfterDb": 0.1
+    }
    },
    {
     "id": "c048",
@@ -70073,12 +70697,25 @@
      "object": "lamps"
     },
     "file": "audio/c/s/c048.ogg",
-    "durS": 1.621,
-    "peakDb": -12.3,
+    "durS": 1.626,
+    "peakDb": -14.21,
     "levelDb": [
-     -31.9,
-     -31.59
-    ]
+     -31.87,
+     -31.58
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -3.3,
+      -3.3,
+      -0.1,
+      0.1,
+      0.1,
+      2.6
+     ],
+     "keywordSpreadBeforeDb": 5.9,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c049",
@@ -70090,12 +70727,25 @@
      "object": "lamps"
     },
     "file": "audio/c/s/c049.ogg",
-    "durS": 1.666,
-    "peakDb": -14.51,
+    "durS": 1.67,
+    "peakDb": -17.3,
     "levelDb": [
-     -31.88,
-     -31.57
-    ]
+     -31.91,
+     -31.62
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -3.2,
+      -3.2,
+      -3.1,
+      3.1,
+      3.1,
+      5.9
+     ],
+     "keywordSpreadBeforeDb": 9.1,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c050",
@@ -70107,12 +70757,25 @@
      "object": "books"
     },
     "file": "audio/c/s/c050.ogg",
-    "durS": 1.576,
-    "peakDb": -12.97,
+    "durS": 1.583,
+    "peakDb": -14.23,
     "levelDb": [
-     -32.02,
-     -31.73
-    ]
+     -31.89,
+     -31.64
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -1.9,
+      -1.9,
+      -0.5,
+      0.5,
+      0.5,
+      6.9
+     ],
+     "keywordSpreadBeforeDb": 8.8,
+     "keywordSpreadAfterDb": 0.1
+    }
    },
    {
     "id": "c051",
@@ -70124,12 +70787,25 @@
      "object": "lamps"
     },
     "file": "audio/c/s/c051.ogg",
-    "durS": 1.698,
-    "peakDb": -13.85,
+    "durS": 1.706,
+    "peakDb": -16.77,
     "levelDb": [
-     -31.84,
-     -31.56
-    ]
+     -31.92,
+     -31.63
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -3.5,
+      -3.5,
+      -0.0,
+      0.0,
+      0.0,
+      5.5
+     ],
+     "keywordSpreadBeforeDb": 9.1,
+     "keywordSpreadAfterDb": 0.1
+    }
    },
    {
     "id": "c052",
@@ -70141,12 +70817,25 @@
      "object": "books"
     },
     "file": "audio/c/s/c052.ogg",
-    "durS": 1.674,
-    "peakDb": -13.38,
+    "durS": 1.758,
+    "peakDb": -16.8,
     "levelDb": [
-     -31.76,
-     -31.5
-    ]
+     -31.74,
+     -31.51
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -4.6,
+      -4.6,
+      -0.9,
+      0.9,
+      0.9,
+      5.4
+     ],
+     "keywordSpreadBeforeDb": 9.9,
+     "keywordSpreadAfterDb": 0.2
+    }
    },
    {
     "id": "c053",
@@ -70158,12 +70847,25 @@
      "object": "drums"
     },
     "file": "audio/c/s/c053.ogg",
-    "durS": 1.7,
-    "peakDb": -12.85,
+    "durS": 1.702,
+    "peakDb": -15.07,
     "levelDb": [
-     -31.94,
-     -31.64
-    ]
+     -31.93,
+     -31.67
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -4.1,
+      -4.1,
+      -1.3,
+      1.3,
+      1.3,
+      3.8
+     ],
+     "keywordSpreadBeforeDb": 7.9,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c054",
@@ -70175,12 +70877,25 @@
      "object": "bags"
     },
     "file": "audio/c/s/c054.ogg",
-    "durS": 1.934,
-    "peakDb": -12.74,
+    "durS": 1.939,
+    "peakDb": -15.65,
     "levelDb": [
-     -31.83,
-     -31.55
-    ]
+     -31.85,
+     -31.62
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -4.1,
+      -4.1,
+      -2.4,
+      2.4,
+      2.4,
+      6.0
+     ],
+     "keywordSpreadBeforeDb": 10.1,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c055",
@@ -70192,12 +70907,25 @@
      "object": "bags"
     },
     "file": "audio/c/s/c055.ogg",
-    "durS": 1.544,
-    "peakDb": -13.1,
+    "durS": 1.555,
+    "peakDb": -15.75,
     "levelDb": [
-     -31.84,
-     -31.55
-    ]
+     -31.91,
+     -31.66
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -5.5,
+      -5.5,
+      1.0,
+      -1.0,
+      -1.0,
+      4.5
+     ],
+     "keywordSpreadBeforeDb": 10.0,
+     "keywordSpreadAfterDb": 0.2
+    }
    },
    {
     "id": "c056",
@@ -70209,12 +70937,25 @@
      "object": "bags"
     },
     "file": "audio/c/s/c056.ogg",
-    "durS": 1.635,
-    "peakDb": -11.98,
+    "durS": 1.646,
+    "peakDb": -14.4,
     "levelDb": [
-     -31.9,
-     -31.61
-    ]
+     -31.89,
+     -31.63
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -3.9,
+      -3.9,
+      0.3,
+      -0.3,
+      -0.3,
+      3.7
+     ],
+     "keywordSpreadBeforeDb": 7.5,
+     "keywordSpreadAfterDb": 0.1
+    }
    },
    {
     "id": "c057",
@@ -70226,12 +70967,25 @@
      "object": "plates"
     },
     "file": "audio/c/s/c057.ogg",
-    "durS": 1.778,
-    "peakDb": -14.14,
+    "durS": 1.782,
+    "peakDb": -15.98,
     "levelDb": [
-     -31.99,
-     -31.71
-    ]
+     -31.87,
+     -31.62
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -3.8,
+      -3.8,
+      -2.0,
+      2.0,
+      2.0,
+      4.0
+     ],
+     "keywordSpreadBeforeDb": 7.8,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c058",
@@ -70243,12 +70997,25 @@
      "object": "plates"
     },
     "file": "audio/c/s/c058.ogg",
-    "durS": 1.792,
-    "peakDb": -13.37,
+    "durS": 1.796,
+    "peakDb": -15.67,
     "levelDb": [
-     -31.86,
+     -31.79,
      -31.54
-    ]
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -3.2,
+      -3.2,
+      0.3,
+      -0.3,
+      -0.3,
+      4.9
+     ],
+     "keywordSpreadBeforeDb": 8.1,
+     "keywordSpreadAfterDb": 0.2
+    }
    },
    {
     "id": "c059",
@@ -70260,12 +71027,25 @@
      "object": "pens"
     },
     "file": "audio/c/s/c059.ogg",
-    "durS": 1.64,
-    "peakDb": -12.99,
+    "durS": 1.645,
+    "peakDb": -15.91,
     "levelDb": [
-     -31.87,
-     -31.59
-    ]
+     -31.94,
+     -31.68
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -5.9,
+      -5.9,
+      -0.1,
+      0.1,
+      0.1,
+      1.7
+     ],
+     "keywordSpreadBeforeDb": 7.6,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c060",
@@ -70277,12 +71057,25 @@
      "object": "gloves"
     },
     "file": "audio/c/s/c060.ogg",
-    "durS": 2.223,
-    "peakDb": -13.08,
+    "durS": 2.23,
+    "peakDb": -13.59,
     "levelDb": [
-     -31.76,
-     -31.48
-    ]
+     -31.8,
+     -31.55
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -2.2,
+      -2.2,
+      -4.8,
+      2.2,
+      2.2,
+      4.9
+     ],
+     "keywordSpreadBeforeDb": 9.7,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c061",
@@ -70294,12 +71087,25 @@
      "object": "books"
     },
     "file": "audio/c/s/c061.ogg",
-    "durS": 1.589,
-    "peakDb": -13.65,
+    "durS": 1.6,
+    "peakDb": -15.83,
     "levelDb": [
-     -31.68,
-     -31.41
-    ]
+     -31.89,
+     -31.61
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -3.0,
+      -3.0,
+      -0.2,
+      0.2,
+      0.2,
+      6.7
+     ],
+     "keywordSpreadBeforeDb": 9.6,
+     "keywordSpreadAfterDb": 0.1
+    }
    },
    {
     "id": "c062",
@@ -70311,12 +71117,25 @@
      "object": "lamps"
     },
     "file": "audio/c/s/c062.ogg",
-    "durS": 1.78,
-    "peakDb": -12.51,
+    "durS": 1.79,
+    "peakDb": -15.83,
     "levelDb": [
-     -31.95,
-     -31.64
-    ]
+     -31.93,
+     -31.66
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -4.8,
+      -4.8,
+      0.3,
+      -0.3,
+      -0.3,
+      5.1
+     ],
+     "keywordSpreadBeforeDb": 9.9,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c063",
@@ -70328,12 +71147,25 @@
      "object": "socks"
     },
     "file": "audio/c/s/c063.ogg",
-    "durS": 1.711,
-    "peakDb": -11.88,
+    "durS": 1.719,
+    "peakDb": -13.7,
     "levelDb": [
-     -31.77,
-     -31.47
-    ]
+     -31.9,
+     -31.61
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -6.8,
+      -6.8,
+      -0.0,
+      0.0,
+      0.0,
+      4.7
+     ],
+     "keywordSpreadBeforeDb": 11.6,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c064",
@@ -70345,12 +71177,25 @@
      "object": "keys"
     },
     "file": "audio/c/s/c064.ogg",
-    "durS": 1.598,
-    "peakDb": -12.14,
+    "durS": 1.602,
+    "peakDb": -15.35,
     "levelDb": [
-     -32.04,
-     -31.76
-    ]
+     -31.98,
+     -31.68
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -6.7,
+      -6.7,
+      0.5,
+      -0.5,
+      -0.5,
+      2.5
+     ],
+     "keywordSpreadBeforeDb": 9.2,
+     "keywordSpreadAfterDb": 0.1
+    }
    },
    {
     "id": "c065",
@@ -70362,12 +71207,25 @@
      "object": "lamps"
     },
     "file": "audio/c/s/c065.ogg",
-    "durS": 1.641,
-    "peakDb": -13.91,
+    "durS": 1.644,
+    "peakDb": -16.12,
     "levelDb": [
-     -31.72,
-     -31.45
-    ]
+     -31.89,
+     -31.64
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -2.3,
+      -2.3,
+      -3.1,
+      2.3,
+      2.3,
+      5.8
+     ],
+     "keywordSpreadBeforeDb": 8.9,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c066",
@@ -70379,12 +71237,25 @@
      "object": "bags"
     },
     "file": "audio/c/s/c066.ogg",
-    "durS": 1.981,
-    "peakDb": -14.09,
+    "durS": 1.984,
+    "peakDb": -15.35,
     "levelDb": [
-     -31.8,
-     -31.51
-    ]
+     -31.79,
+     -31.52
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -2.1,
+      -2.1,
+      -3.6,
+      2.1,
+      2.1,
+      5.6
+     ],
+     "keywordSpreadBeforeDb": 9.2,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c067",
@@ -70396,12 +71267,25 @@
      "object": "gloves"
     },
     "file": "audio/c/s/c067.ogg",
-    "durS": 1.758,
-    "peakDb": -13.32,
+    "durS": 1.765,
+    "peakDb": -16.11,
     "levelDb": [
-     -31.74,
-     -31.41
-    ]
+     -31.87,
+     -31.61
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -4.8,
+      -4.8,
+      0.7,
+      -0.7,
+      -0.7,
+      3.5
+     ],
+     "keywordSpreadBeforeDb": 8.3,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c068",
@@ -70413,12 +71297,25 @@
      "object": "mugs"
     },
     "file": "audio/c/s/c068.ogg",
-    "durS": 1.729,
-    "peakDb": -10.63,
+    "durS": 1.739,
+    "peakDb": -14.36,
     "levelDb": [
-     -31.81,
-     -31.51
-    ]
+     -31.97,
+     -31.64
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -5.1,
+      -5.1,
+      -0.9,
+      0.9,
+      0.9,
+      2.9
+     ],
+     "keywordSpreadBeforeDb": 8.0,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c069",
@@ -70430,12 +71327,25 @@
      "object": "plates"
     },
     "file": "audio/c/s/c069.ogg",
-    "durS": 1.62,
-    "peakDb": -12.84,
+    "durS": 1.633,
+    "peakDb": -15.25,
     "levelDb": [
      -31.93,
-     -31.64
-    ]
+     -31.71
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -5.1,
+      -5.1,
+      2.0,
+      -2.0,
+      -2.0,
+      5.2
+     ],
+     "keywordSpreadBeforeDb": 10.3,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c070",
@@ -70447,12 +71357,25 @@
      "object": "socks"
     },
     "file": "audio/c/s/c070.ogg",
-    "durS": 1.657,
-    "peakDb": -14.61,
+    "durS": 1.668,
+    "peakDb": -15.78,
     "levelDb": [
-     -31.92,
-     -31.57
-    ]
+     -31.94,
+     -31.65
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -4.8,
+      -4.8,
+      -0.6,
+      0.6,
+      0.6,
+      3.8
+     ],
+     "keywordSpreadBeforeDb": 8.6,
+     "keywordSpreadAfterDb": 0.2
+    }
    },
    {
     "id": "c071",
@@ -70464,12 +71387,25 @@
      "object": "pens"
     },
     "file": "audio/c/s/c071.ogg",
-    "durS": 1.609,
-    "peakDb": -12.35,
+    "durS": 1.619,
+    "peakDb": -16.11,
     "levelDb": [
-     -31.72,
-     -31.49
-    ]
+     -31.79,
+     -31.59
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -4.1,
+      -4.1,
+      -2.6,
+      2.6,
+      2.6,
+      5.9
+     ],
+     "keywordSpreadBeforeDb": 10.0,
+     "keywordSpreadAfterDb": 0.2
+    }
    },
    {
     "id": "c072",
@@ -70481,12 +71417,25 @@
      "object": "lamps"
     },
     "file": "audio/c/s/c072.ogg",
-    "durS": 1.617,
-    "peakDb": -12.71,
+    "durS": 1.624,
+    "peakDb": -15.71,
     "levelDb": [
-     -31.77,
-     -31.49
-    ]
+     -31.84,
+     -31.58
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -3.7,
+      -3.7,
+      -0.5,
+      0.5,
+      0.5,
+      5.0
+     ],
+     "keywordSpreadBeforeDb": 8.7,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c073",
@@ -70498,12 +71447,25 @@
      "object": "lamps"
     },
     "file": "audio/c/s/c073.ogg",
-    "durS": 1.716,
-    "peakDb": -12.2,
+    "durS": 1.721,
+    "peakDb": -15.13,
     "levelDb": [
-     -31.84,
-     -31.54
-    ]
+     -31.95,
+     -31.66
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -5.5,
+      -5.5,
+      0.9,
+      -0.9,
+      -0.9,
+      2.3
+     ],
+     "keywordSpreadBeforeDb": 7.9,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c074",
@@ -70515,12 +71477,25 @@
      "object": "gloves"
     },
     "file": "audio/c/s/c074.ogg",
-    "durS": 1.782,
-    "peakDb": -11.33,
+    "durS": 1.791,
+    "peakDb": -15.32,
     "levelDb": [
-     -31.86,
-     -31.63
-    ]
+     -31.91,
+     -31.65
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -6.6,
+      -6.6,
+      -0.1,
+      0.1,
+      0.1,
+      3.7
+     ],
+     "keywordSpreadBeforeDb": 10.3,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c075",
@@ -70532,12 +71507,25 @@
      "object": "pens"
     },
     "file": "audio/c/s/c075.ogg",
-    "durS": 1.836,
-    "peakDb": -13.65,
+    "durS": 1.841,
+    "peakDb": -16.27,
     "levelDb": [
-     -31.79,
-     -31.48
-    ]
+     -31.86,
+     -31.58
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -4.0,
+      -4.0,
+      -1.2,
+      1.2,
+      1.2,
+      4.0
+     ],
+     "keywordSpreadBeforeDb": 8.0,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c076",
@@ -70549,12 +71537,25 @@
      "object": "pens"
     },
     "file": "audio/c/s/c076.ogg",
-    "durS": 1.732,
-    "peakDb": -13.98,
+    "durS": 1.737,
+    "peakDb": -16.28,
     "levelDb": [
-     -31.82,
-     -31.55
-    ]
+     -31.93,
+     -31.66
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -3.6,
+      -3.6,
+      -0.2,
+      0.2,
+      0.2,
+      4.7
+     ],
+     "keywordSpreadBeforeDb": 8.4,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c077",
@@ -70566,12 +71567,25 @@
      "object": "gloves"
     },
     "file": "audio/c/s/c077.ogg",
-    "durS": 1.821,
-    "peakDb": -14.52,
+    "durS": 1.822,
+    "peakDb": -16.44,
     "levelDb": [
-     -31.8,
-     -31.5
-    ]
+     -31.87,
+     -31.58
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -4.6,
+      -4.6,
+      -1.1,
+      1.1,
+      1.1,
+      3.0
+     ],
+     "keywordSpreadBeforeDb": 7.5,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c078",
@@ -70583,12 +71597,25 @@
      "object": "bags"
     },
     "file": "audio/c/s/c078.ogg",
-    "durS": 1.615,
-    "peakDb": -12.59,
+    "durS": 1.626,
+    "peakDb": -15.24,
     "levelDb": [
-     -31.87,
-     -31.58
-    ]
+     -31.79,
+     -31.52
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -4.9,
+      -4.9,
+      -2.1,
+      2.1,
+      2.1,
+      4.7
+     ],
+     "keywordSpreadBeforeDb": 9.5,
+     "keywordSpreadAfterDb": 0.2
+    }
    },
    {
     "id": "c079",
@@ -70600,12 +71627,25 @@
      "object": "pens"
     },
     "file": "audio/c/s/c079.ogg",
-    "durS": 1.766,
-    "peakDb": -13.04,
+    "durS": 1.769,
+    "peakDb": -15.21,
     "levelDb": [
-     -31.74,
-     -31.44
-    ]
+     -31.79,
+     -31.46
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -2.5,
+      -2.5,
+      -2.7,
+      2.5,
+      2.5,
+      6.2
+     ],
+     "keywordSpreadBeforeDb": 8.9,
+     "keywordSpreadAfterDb": 0.1
+    }
    },
    {
     "id": "c080",
@@ -70617,12 +71657,25 @@
      "object": "drums"
     },
     "file": "audio/c/s/c080.ogg",
-    "durS": 1.79,
-    "peakDb": -13.31,
+    "durS": 1.793,
+    "peakDb": -16.57,
     "levelDb": [
-     -31.77,
-     -31.49
-    ]
+     -31.91,
+     -31.64
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -4.7,
+      -4.7,
+      1.0,
+      -1.0,
+      -1.0,
+      3.2
+     ],
+     "keywordSpreadBeforeDb": 7.8,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c081",
@@ -70634,12 +71687,25 @@
      "object": "socks"
     },
     "file": "audio/c/s/c081.ogg",
-    "durS": 1.681,
-    "peakDb": -12.0,
+    "durS": 1.693,
+    "peakDb": -14.76,
     "levelDb": [
-     -31.83,
-     -31.47
-    ]
+     -31.93,
+     -31.64
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -5.3,
+      -5.3,
+      0.0,
+      -0.0,
+      -0.0,
+      5.8
+     ],
+     "keywordSpreadBeforeDb": 11.1,
+     "keywordSpreadAfterDb": 0.1
+    }
    },
    {
     "id": "c082",
@@ -70651,12 +71717,25 @@
      "object": "pens"
     },
     "file": "audio/c/s/c082.ogg",
-    "durS": 1.69,
-    "peakDb": -12.19,
+    "durS": 1.698,
+    "peakDb": -14.74,
     "levelDb": [
-     -31.83,
-     -31.54
-    ]
+     -31.86,
+     -31.59
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -4.8,
+      -4.8,
+      -1.0,
+      1.0,
+      1.0,
+      3.4
+     ],
+     "keywordSpreadBeforeDb": 8.2,
+     "keywordSpreadAfterDb": 0.1
+    }
    },
    {
     "id": "c083",
@@ -70668,12 +71747,25 @@
      "object": "plates"
     },
     "file": "audio/c/s/c083.ogg",
-    "durS": 1.715,
-    "peakDb": -14.13,
+    "durS": 1.816,
+    "peakDb": -15.72,
     "levelDb": [
-     -31.94,
-     -31.65
-    ]
+     -31.92,
+     -31.66
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -2.1,
+      -2.1,
+      -3.9,
+      2.1,
+      2.1,
+      7.5
+     ],
+     "keywordSpreadBeforeDb": 11.4,
+     "keywordSpreadAfterDb": 0.1
+    }
    },
    {
     "id": "c084",
@@ -70685,12 +71777,25 @@
      "object": "plates"
     },
     "file": "audio/c/s/c084.ogg",
-    "durS": 1.718,
-    "peakDb": -14.17,
+    "durS": 1.819,
+    "peakDb": -15.45,
     "levelDb": [
-     -31.74,
-     -31.45
-    ]
+     -31.85,
+     -31.6
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -1.9,
+      -1.9,
+      -4.0,
+      1.9,
+      1.9,
+      9.8
+     ],
+     "keywordSpreadBeforeDb": 13.8,
+     "keywordSpreadAfterDb": 0.1
+    }
    },
    {
     "id": "c085",
@@ -70702,12 +71807,25 @@
      "object": "lamps"
     },
     "file": "audio/c/s/c085.ogg",
-    "durS": 1.78,
-    "peakDb": -11.94,
+    "durS": 1.784,
+    "peakDb": -13.89,
     "levelDb": [
-     -31.84,
-     -31.54
-    ]
+     -31.87,
+     -31.59
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -2.2,
+      -2.2,
+      -1.2,
+      1.2,
+      1.2,
+      4.3
+     ],
+     "keywordSpreadBeforeDb": 6.5,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c086",
@@ -70719,12 +71837,25 @@
      "object": "drums"
     },
     "file": "audio/c/s/c086.ogg",
-    "durS": 1.694,
-    "peakDb": -14.02,
+    "durS": 1.698,
+    "peakDb": -16.6,
     "levelDb": [
-     -31.86,
-     -31.54
-    ]
+     -31.93,
+     -31.65
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -3.1,
+      -3.1,
+      -2.1,
+      2.1,
+      2.1,
+      4.0
+     ],
+     "keywordSpreadBeforeDb": 7.1,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c087",
@@ -70736,12 +71867,25 @@
      "object": "drums"
     },
     "file": "audio/c/s/c087.ogg",
-    "durS": 2.003,
-    "peakDb": -15.21,
+    "durS": 2.004,
+    "peakDb": -16.13,
     "levelDb": [
-     -31.74,
-     -31.43
-    ]
+     -31.81,
+     -31.53
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -1.8,
+      -1.8,
+      -3.1,
+      1.8,
+      1.8,
+      5.5
+     ],
+     "keywordSpreadBeforeDb": 8.6,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c088",
@@ -70753,12 +71897,25 @@
      "object": "drums"
     },
     "file": "audio/c/s/c088.ogg",
-    "durS": 1.765,
-    "peakDb": -12.86,
+    "durS": 1.769,
+    "peakDb": -16.19,
     "levelDb": [
-     -31.73,
-     -31.46
-    ]
+     -31.89,
+     -31.62
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -3.4,
+      -3.4,
+      -3.3,
+      3.3,
+      3.3,
+      5.0
+     ],
+     "keywordSpreadBeforeDb": 8.4,
+     "keywordSpreadAfterDb": 0.1
+    }
    },
    {
     "id": "c089",
@@ -70770,12 +71927,25 @@
      "object": "bags"
     },
     "file": "audio/c/s/c089.ogg",
-    "durS": 1.726,
-    "peakDb": -12.83,
+    "durS": 1.733,
+    "peakDb": -15.65,
     "levelDb": [
-     -31.85,
-     -31.56
-    ]
+     -31.86,
+     -31.63
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -3.7,
+      -3.7,
+      1.4,
+      -1.4,
+      -1.4,
+      5.9
+     ],
+     "keywordSpreadBeforeDb": 9.5,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c090",
@@ -70787,12 +71957,25 @@
      "object": "socks"
     },
     "file": "audio/c/s/c090.ogg",
-    "durS": 1.815,
-    "peakDb": -13.56,
+    "durS": 1.825,
+    "peakDb": -15.09,
     "levelDb": [
-     -31.81,
-     -31.52
-    ]
+     -32.01,
+     -31.77
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -3.0,
+      -3.0,
+      -1.6,
+      1.6,
+      1.6,
+      7.7
+     ],
+     "keywordSpreadBeforeDb": 10.6,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c091",
@@ -70804,12 +71987,25 @@
      "object": "pens"
     },
     "file": "audio/c/s/c091.ogg",
-    "durS": 1.77,
-    "peakDb": -12.58,
+    "durS": 1.775,
+    "peakDb": -14.8,
     "levelDb": [
-     -31.6,
-     -31.29
-    ]
+     -31.81,
+     -31.47
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -4.3,
+      -4.3,
+      -1.2,
+      1.2,
+      1.2,
+      1.8
+     ],
+     "keywordSpreadBeforeDb": 6.1,
+     "keywordSpreadAfterDb": 0.2
+    }
    },
    {
     "id": "c092",
@@ -70821,12 +72017,25 @@
      "object": "plates"
     },
     "file": "audio/c/s/c092.ogg",
-    "durS": 1.647,
-    "peakDb": -12.94,
+    "durS": 1.653,
+    "peakDb": -15.97,
     "levelDb": [
-     -31.89,
-     -31.6
-    ]
+     -31.95,
+     -31.7
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -4.6,
+      -4.6,
+      -1.2,
+      1.2,
+      1.2,
+      5.1
+     ],
+     "keywordSpreadBeforeDb": 9.7,
+     "keywordSpreadAfterDb": 0.6
+    }
    },
    {
     "id": "c093",
@@ -70838,12 +72047,25 @@
      "object": "pens"
     },
     "file": "audio/c/s/c093.ogg",
-    "durS": 1.737,
-    "peakDb": -14.3,
+    "durS": 1.741,
+    "peakDb": -16.28,
     "levelDb": [
-     -31.84,
+     -31.82,
      -31.53
-    ]
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -4.3,
+      -4.3,
+      -2.0,
+      2.0,
+      2.0,
+      2.6
+     ],
+     "keywordSpreadBeforeDb": 6.9,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c094",
@@ -70855,12 +72077,25 @@
      "object": "gloves"
     },
     "file": "audio/c/s/c094.ogg",
-    "durS": 1.725,
-    "peakDb": -12.39,
+    "durS": 1.73,
+    "peakDb": -16.01,
     "levelDb": [
-     -31.62,
-     -31.34
-    ]
+     -31.74,
+     -31.47
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -5.0,
+      -5.0,
+      0.1,
+      -0.1,
+      -0.1,
+      3.2
+     ],
+     "keywordSpreadBeforeDb": 8.2,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c095",
@@ -70872,12 +72107,25 @@
      "object": "gloves"
     },
     "file": "audio/c/s/c095.ogg",
-    "durS": 1.783,
-    "peakDb": -13.46,
+    "durS": 1.79,
+    "peakDb": -15.18,
     "levelDb": [
      -31.87,
-     -31.57
-    ]
+     -31.6
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -1.3,
+      -1.3,
+      -1.8,
+      1.3,
+      1.3,
+      5.4
+     ],
+     "keywordSpreadBeforeDb": 7.2,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c096",
@@ -70889,12 +72137,25 @@
      "object": "bags"
     },
     "file": "audio/c/s/c096.ogg",
-    "durS": 1.549,
-    "peakDb": -14.22,
+    "durS": 1.551,
+    "peakDb": -16.11,
     "levelDb": [
-     -31.81,
-     -31.6
-    ]
+     -31.85,
+     -31.57
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -5.3,
+      -5.3,
+      0.9,
+      -0.9,
+      -0.9,
+      3.9
+     ],
+     "keywordSpreadBeforeDb": 9.2,
+     "keywordSpreadAfterDb": 0.1
+    }
    },
    {
     "id": "c097",
@@ -70906,12 +72167,25 @@
      "object": "keys"
     },
     "file": "audio/c/s/c097.ogg",
-    "durS": 1.685,
-    "peakDb": -11.41,
+    "durS": 1.694,
+    "peakDb": -14.75,
     "levelDb": [
-     -31.87,
-     -31.57
-    ]
+     -31.8,
+     -31.56
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -6.8,
+      -6.8,
+      -0.7,
+      0.7,
+      0.7,
+      4.0
+     ],
+     "keywordSpreadBeforeDb": 10.8,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c098",
@@ -70923,12 +72197,25 @@
      "object": "books"
     },
     "file": "audio/c/s/c098.ogg",
-    "durS": 1.631,
-    "peakDb": -13.9,
+    "durS": 1.634,
+    "peakDb": -16.37,
     "levelDb": [
-     -31.69,
-     -31.42
-    ]
+     -31.85,
+     -31.6
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -5.0,
+      -5.0,
+      -1.6,
+      1.6,
+      1.6,
+      4.5
+     ],
+     "keywordSpreadBeforeDb": 9.4,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c099",
@@ -70940,12 +72227,25 @@
      "object": "plates"
     },
     "file": "audio/c/s/c099.ogg",
-    "durS": 1.735,
-    "peakDb": -12.47,
+    "durS": 1.747,
+    "peakDb": -15.69,
     "levelDb": [
-     -31.86,
-     -31.57
-    ]
+     -31.89,
+     -31.64
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -6.1,
+      -6.1,
+      0.9,
+      -0.9,
+      -0.9,
+      4.4
+     ],
+     "keywordSpreadBeforeDb": 10.5,
+     "keywordSpreadAfterDb": 0.1
+    }
    },
    {
     "id": "c100",
@@ -70957,12 +72257,25 @@
      "object": "pens"
     },
     "file": "audio/c/s/c100.ogg",
-    "durS": 1.636,
-    "peakDb": -13.93,
+    "durS": 1.639,
+    "peakDb": -14.75,
     "levelDb": [
-     -31.87,
-     -31.6
-    ]
+     -31.92,
+     -31.66
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -4.7,
+      -4.7,
+      -1.1,
+      1.1,
+      1.1,
+      3.0
+     ],
+     "keywordSpreadBeforeDb": 7.8,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c101",
@@ -70974,12 +72287,25 @@
      "object": "pens"
     },
     "file": "audio/c/s/c101.ogg",
-    "durS": 1.705,
-    "peakDb": -13.09,
+    "durS": 1.708,
+    "peakDb": -16.08,
     "levelDb": [
-     -31.8,
-     -31.54
-    ]
+     -31.79,
+     -31.55
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -3.9,
+      -3.9,
+      -2.4,
+      2.4,
+      2.4,
+      4.6
+     ],
+     "keywordSpreadBeforeDb": 8.6,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c102",
@@ -70991,12 +72317,25 @@
      "object": "mugs"
     },
     "file": "audio/c/s/c102.ogg",
-    "durS": 1.734,
-    "peakDb": -14.26,
+    "durS": 1.737,
+    "peakDb": -16.12,
     "levelDb": [
-     -31.81,
-     -31.5
-    ]
+     -31.92,
+     -31.63
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -3.6,
+      -3.6,
+      -1.6,
+      1.6,
+      1.6,
+      1.8
+     ],
+     "keywordSpreadBeforeDb": 5.4,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c103",
@@ -71008,12 +72347,25 @@
      "object": "gloves"
     },
     "file": "audio/c/s/c103.ogg",
-    "durS": 1.807,
-    "peakDb": -13.6,
+    "durS": 1.811,
+    "peakDb": -15.38,
     "levelDb": [
-     -31.8,
-     -31.5
-    ]
+     -31.89,
+     -31.61
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -3.0,
+      -3.0,
+      -2.3,
+      2.3,
+      2.3,
+      7.3
+     ],
+     "keywordSpreadBeforeDb": 10.3,
+     "keywordSpreadAfterDb": 0.1
+    }
    },
    {
     "id": "c104",
@@ -71025,12 +72377,25 @@
      "object": "pens"
     },
     "file": "audio/c/s/c104.ogg",
-    "durS": 1.711,
-    "peakDb": -13.13,
+    "durS": 1.716,
+    "peakDb": -16.59,
     "levelDb": [
-     -31.75,
-     -31.49
-    ]
+     -31.88,
+     -31.65
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -5.3,
+      -5.3,
+      -1.8,
+      1.8,
+      1.8,
+      3.9
+     ],
+     "keywordSpreadBeforeDb": 9.2,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c105",
@@ -71042,12 +72407,25 @@
      "object": "pens"
     },
     "file": "audio/c/s/c105.ogg",
-    "durS": 1.896,
-    "peakDb": -12.24,
+    "durS": 1.899,
+    "peakDb": -15.1,
     "levelDb": [
-     -31.83,
-     -31.54
-    ]
+     -31.9,
+     -31.63
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -4.1,
+      -4.1,
+      -1.9,
+      1.9,
+      1.9,
+      5.2
+     ],
+     "keywordSpreadBeforeDb": 9.3,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c106",
@@ -71059,12 +72437,25 @@
      "object": "lamps"
     },
     "file": "audio/c/s/c106.ogg",
-    "durS": 1.657,
-    "peakDb": -12.72,
+    "durS": 1.661,
+    "peakDb": -16.04,
     "levelDb": [
-     -31.92,
-     -31.62
-    ]
+     -31.93,
+     -31.65
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -6.0,
+      -6.0,
+      0.0,
+      -0.0,
+      -0.0,
+      2.8
+     ],
+     "keywordSpreadBeforeDb": 8.8,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c107",
@@ -71076,12 +72467,25 @@
      "object": "pens"
     },
     "file": "audio/c/s/c107.ogg",
-    "durS": 1.759,
-    "peakDb": -14.02,
+    "durS": 1.768,
+    "peakDb": -16.52,
     "levelDb": [
-     -31.97,
-     -31.65
-    ]
+     -31.9,
+     -31.62
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -2.8,
+      -2.8,
+      -0.3,
+      0.3,
+      0.3,
+      4.5
+     ],
+     "keywordSpreadBeforeDb": 7.4,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c108",
@@ -71093,12 +72497,25 @@
      "object": "bags"
     },
     "file": "audio/c/s/c108.ogg",
-    "durS": 1.866,
-    "peakDb": -12.06,
+    "durS": 1.875,
+    "peakDb": -15.48,
     "levelDb": [
      -31.86,
-     -31.57
-    ]
+     -31.6
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -4.9,
+      -4.9,
+      0.2,
+      -0.2,
+      -0.2,
+      4.9
+     ],
+     "keywordSpreadBeforeDb": 9.9,
+     "keywordSpreadAfterDb": 0.1
+    }
    },
    {
     "id": "c109",
@@ -71110,12 +72527,25 @@
      "object": "mugs"
     },
     "file": "audio/c/s/c109.ogg",
-    "durS": 1.701,
-    "peakDb": -11.38,
+    "durS": 1.703,
+    "peakDb": -15.28,
     "levelDb": [
-     -31.84,
-     -31.55
-    ]
+     -31.86,
+     -31.59
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -6.2,
+      -6.2,
+      2.1,
+      -0.2,
+      -0.2,
+      0.2
+     ],
+     "keywordSpreadBeforeDb": 8.4,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c110",
@@ -71127,12 +72557,25 @@
      "object": "keys"
     },
     "file": "audio/c/s/c110.ogg",
-    "durS": 1.726,
-    "peakDb": -12.48,
+    "durS": 1.731,
+    "peakDb": -15.86,
     "levelDb": [
-     -31.97,
+     -31.9,
      -31.67
-    ]
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -6.2,
+      -6.2,
+      -1.4,
+      1.4,
+      1.4,
+      5.0
+     ],
+     "keywordSpreadBeforeDb": 11.1,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c111",
@@ -71144,12 +72587,25 @@
      "object": "plates"
     },
     "file": "audio/c/s/c111.ogg",
-    "durS": 1.695,
-    "peakDb": -13.08,
+    "durS": 1.7,
+    "peakDb": -15.34,
     "levelDb": [
-     -31.71,
-     -31.41
-    ]
+     -31.78,
+     -31.52
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -3.8,
+      -3.8,
+      -1.3,
+      1.3,
+      1.3,
+      4.1
+     ],
+     "keywordSpreadBeforeDb": 7.9,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c112",
@@ -71161,12 +72617,25 @@
      "object": "socks"
     },
     "file": "audio/c/s/c112.ogg",
-    "durS": 1.654,
-    "peakDb": -14.3,
+    "durS": 1.662,
+    "peakDb": -14.58,
     "levelDb": [
-     -31.83,
-     -31.53
-    ]
+     -31.95,
+     -31.68
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -6.0,
+      -6.0,
+      -1.2,
+      1.2,
+      1.2,
+      6.2
+     ],
+     "keywordSpreadBeforeDb": 12.1,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c113",
@@ -71178,12 +72647,25 @@
      "object": "bags"
     },
     "file": "audio/c/s/c113.ogg",
-    "durS": 1.799,
-    "peakDb": -14.18,
+    "durS": 1.808,
+    "peakDb": -16.43,
     "levelDb": [
-     -31.88,
-     -31.57
-    ]
+     -31.98,
+     -31.69
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -3.1,
+      -3.1,
+      -0.7,
+      0.7,
+      0.7,
+      5.3
+     ],
+     "keywordSpreadBeforeDb": 8.5,
+     "keywordSpreadAfterDb": 0.1
+    }
    },
    {
     "id": "c114",
@@ -71195,12 +72677,25 @@
      "object": "lamps"
     },
     "file": "audio/c/s/c114.ogg",
-    "durS": 1.655,
-    "peakDb": -12.37,
+    "durS": 1.661,
+    "peakDb": -15.51,
     "levelDb": [
-     -31.89,
-     -31.53
-    ]
+     -31.84,
+     -31.56
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -4.7,
+      -4.7,
+      0.4,
+      -0.4,
+      -0.4,
+      3.8
+     ],
+     "keywordSpreadBeforeDb": 8.5,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c115",
@@ -71212,12 +72707,25 @@
      "object": "drums"
     },
     "file": "audio/c/s/c115.ogg",
-    "durS": 1.7,
-    "peakDb": -12.91,
+    "durS": 1.701,
+    "peakDb": -16.45,
     "levelDb": [
-     -31.83,
-     -31.56
-    ]
+     -31.88,
+     -31.63
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -4.3,
+      -4.3,
+      -0.8,
+      0.8,
+      0.8,
+      4.6
+     ],
+     "keywordSpreadBeforeDb": 9.0,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c116",
@@ -71229,12 +72737,25 @@
      "object": "mugs"
     },
     "file": "audio/c/s/c116.ogg",
-    "durS": 1.637,
-    "peakDb": -12.71,
+    "durS": 1.64,
+    "peakDb": -15.66,
     "levelDb": [
-     -31.88,
-     -31.6
-    ]
+     -31.97,
+     -31.7
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -5.6,
+      -5.6,
+      0.8,
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "keywordSpreadBeforeDb": 6.4,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c117",
@@ -71246,12 +72767,25 @@
      "object": "gloves"
     },
     "file": "audio/c/s/c117.ogg",
-    "durS": 2.122,
-    "peakDb": -13.55,
+    "durS": 2.13,
+    "peakDb": -14.45,
     "levelDb": [
-     -31.86,
-     -31.58
-    ]
+     -31.83,
+     -31.63
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -2.5,
+      -2.5,
+      -4.8,
+      2.5,
+      2.5,
+      5.0
+     ],
+     "keywordSpreadBeforeDb": 9.8,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c118",
@@ -71263,12 +72797,25 @@
      "object": "lamps"
     },
     "file": "audio/c/s/c118.ogg",
-    "durS": 1.7,
-    "peakDb": -11.97,
+    "durS": 1.706,
+    "peakDb": -15.22,
     "levelDb": [
-     -31.9,
-     -31.6
-    ]
+     -31.96,
+     -31.68
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -5.9,
+      -5.9,
+      1.2,
+      -1.2,
+      -1.2,
+      3.0
+     ],
+     "keywordSpreadBeforeDb": 8.9,
+     "keywordSpreadAfterDb": 0.4
+    }
    },
    {
     "id": "c119",
@@ -71280,12 +72827,25 @@
      "object": "bags"
     },
     "file": "audio/c/s/c119.ogg",
-    "durS": 1.676,
-    "peakDb": -12.83,
+    "durS": 1.68,
+    "peakDb": -14.51,
     "levelDb": [
-     -31.91,
-     -31.63
-    ]
+     -31.9,
+     -31.64
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -1.7,
+      -1.7,
+      -3.9,
+      1.7,
+      1.7,
+      6.3
+     ],
+     "keywordSpreadBeforeDb": 10.2,
+     "keywordSpreadAfterDb": 0.1
+    }
    },
    {
     "id": "c120",
@@ -71297,12 +72857,25 @@
      "object": "drums"
     },
     "file": "audio/c/s/c120.ogg",
-    "durS": 1.795,
-    "peakDb": -14.34,
+    "durS": 1.797,
+    "peakDb": -17.12,
     "levelDb": [
-     -31.85,
-     -31.55
-    ]
+     -31.84,
+     -31.63
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -2.1,
+      -2.1,
+      -2.7,
+      2.1,
+      2.1,
+      6.2
+     ],
+     "keywordSpreadBeforeDb": 8.9,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c121",
@@ -71314,12 +72887,25 @@
      "object": "plates"
     },
     "file": "audio/c/s/c121.ogg",
-    "durS": 1.764,
-    "peakDb": -14.33,
+    "durS": 1.767,
+    "peakDb": -16.72,
     "levelDb": [
      -31.84,
-     -31.54
-    ]
+     -31.58
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -3.6,
+      -3.6,
+      -1.0,
+      1.0,
+      1.0,
+      5.1
+     ],
+     "keywordSpreadBeforeDb": 8.7,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c122",
@@ -71331,12 +72917,25 @@
      "object": "gloves"
     },
     "file": "audio/c/s/c122.ogg",
-    "durS": 1.614,
-    "peakDb": -13.04,
+    "durS": 1.619,
+    "peakDb": -15.63,
     "levelDb": [
-     -31.87,
-     -31.59
-    ]
+     -31.9,
+     -31.63
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -4.4,
+      -4.4,
+      1.8,
+      -1.8,
+      -1.8,
+      3.8
+     ],
+     "keywordSpreadBeforeDb": 8.2,
+     "keywordSpreadAfterDb": 0.1
+    }
    },
    {
     "id": "c123",
@@ -71348,12 +72947,25 @@
      "object": "mugs"
     },
     "file": "audio/c/s/c123.ogg",
-    "durS": 1.832,
-    "peakDb": -14.57,
+    "durS": 1.84,
+    "peakDb": -14.74,
     "levelDb": [
-     -31.75,
-     -31.45
-    ]
+     -31.82,
+     -31.54
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -2.4,
+      -2.4,
+      -4.8,
+      2.4,
+      2.4,
+      4.8
+     ],
+     "keywordSpreadBeforeDb": 9.6,
+     "keywordSpreadAfterDb": 0.1
+    }
    },
    {
     "id": "c124",
@@ -71365,12 +72977,25 @@
      "object": "bags"
     },
     "file": "audio/c/s/c124.ogg",
-    "durS": 1.716,
-    "peakDb": -13.87,
+    "durS": 1.72,
+    "peakDb": -15.57,
     "levelDb": [
-     -31.8,
-     -31.54
-    ]
+     -31.89,
+     -31.62
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -4.0,
+      -4.0,
+      -1.0,
+      1.0,
+      1.0,
+      5.2
+     ],
+     "keywordSpreadBeforeDb": 9.2,
+     "keywordSpreadAfterDb": 0.3
+    }
    },
    {
     "id": "c125",
@@ -71382,12 +73007,25 @@
      "object": "keys"
     },
     "file": "audio/c/s/c125.ogg",
-    "durS": 1.876,
-    "peakDb": -14.1,
+    "durS": 1.88,
+    "peakDb": -16.67,
     "levelDb": [
-     -31.88,
-     -31.57
-    ]
+     -31.86,
+     -31.58
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -3.3,
+      -3.3,
+      -2.0,
+      2.0,
+      2.0,
+      4.9
+     ],
+     "keywordSpreadBeforeDb": 8.2,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c126",
@@ -71399,12 +73037,25 @@
      "object": "mugs"
     },
     "file": "audio/c/s/c126.ogg",
-    "durS": 1.827,
-    "peakDb": -12.36,
+    "durS": 1.835,
+    "peakDb": -15.35,
     "levelDb": [
-     -31.84,
-     -31.55
-    ]
+     -31.86,
+     -31.58
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -5.1,
+      -5.1,
+      -0.3,
+      0.3,
+      0.3,
+      1.4
+     ],
+     "keywordSpreadBeforeDb": 6.5,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c127",
@@ -71416,12 +73067,25 @@
      "object": "keys"
     },
     "file": "audio/c/s/c127.ogg",
-    "durS": 1.729,
-    "peakDb": -12.59,
+    "durS": 1.732,
+    "peakDb": -15.39,
     "levelDb": [
-     -31.86,
-     -31.57
-    ]
+     -31.88,
+     -31.62
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -5.7,
+      -5.7,
+      -0.0,
+      0.0,
+      0.0,
+      3.5
+     ],
+     "keywordSpreadBeforeDb": 9.1,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c128",
@@ -71433,12 +73097,25 @@
      "object": "lamps"
     },
     "file": "audio/c/s/c128.ogg",
-    "durS": 1.569,
-    "peakDb": -13.09,
+    "durS": 1.577,
+    "peakDb": -16.07,
     "levelDb": [
-     -31.83,
-     -31.55
-    ]
+     -31.96,
+     -31.68
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -6.7,
+      -6.7,
+      0.0,
+      -0.0,
+      -0.0,
+      1.3
+     ],
+     "keywordSpreadBeforeDb": 8.1,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c129",
@@ -71450,12 +73127,25 @@
      "object": "drums"
     },
     "file": "audio/c/s/c129.ogg",
-    "durS": 1.67,
-    "peakDb": -13.33,
+    "durS": 1.681,
+    "peakDb": -16.19,
     "levelDb": [
-     -31.85,
+     -31.84,
      -31.56
-    ]
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -6.0,
+      -6.0,
+      0.2,
+      -0.2,
+      -0.2,
+      2.2
+     ],
+     "keywordSpreadBeforeDb": 8.2,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c130",
@@ -71467,12 +73157,25 @@
      "object": "mugs"
     },
     "file": "audio/c/s/c130.ogg",
-    "durS": 1.799,
-    "peakDb": -12.58,
+    "durS": 1.803,
+    "peakDb": -15.11,
     "levelDb": [
-     -31.98,
-     -31.7
-    ]
+     -31.85,
+     -31.63
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -5.0,
+      -5.0,
+      -0.7,
+      0.7,
+      0.7,
+      0.8
+     ],
+     "keywordSpreadBeforeDb": 5.9,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c131",
@@ -71484,12 +73187,25 @@
      "object": "gloves"
     },
     "file": "audio/c/s/c131.ogg",
-    "durS": 1.639,
-    "peakDb": -13.44,
+    "durS": 1.648,
+    "peakDb": -16.67,
     "levelDb": [
-     -31.72,
-     -31.43
-    ]
+     -31.85,
+     -31.58
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -4.8,
+      -4.8,
+      0.3,
+      -0.3,
+      -0.3,
+      3.9
+     ],
+     "keywordSpreadBeforeDb": 8.6,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c132",
@@ -71501,12 +73217,25 @@
      "object": "keys"
     },
     "file": "audio/c/s/c132.ogg",
-    "durS": 1.604,
-    "peakDb": -13.04,
+    "durS": 1.611,
+    "peakDb": -15.78,
     "levelDb": [
-     -31.82,
-     -31.59
-    ]
+     -31.88,
+     -31.65
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -6.0,
+      -6.0,
+      -1.1,
+      1.1,
+      1.1,
+      3.6
+     ],
+     "keywordSpreadBeforeDb": 9.6,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c133",
@@ -71519,11 +73248,24 @@
     },
     "file": "audio/c/s/c133.ogg",
     "durS": 1.74,
-    "peakDb": -12.02,
+    "peakDb": -14.9,
     "levelDb": [
-     -31.78,
-     -31.51
-    ]
+     -31.96,
+     -31.68
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -4.4,
+      -4.4,
+      -0.9,
+      0.9,
+      0.9,
+      1.9
+     ],
+     "keywordSpreadBeforeDb": 6.3,
+     "keywordSpreadAfterDb": 0.2
+    }
    },
    {
     "id": "c134",
@@ -71535,12 +73277,25 @@
      "object": "drums"
     },
     "file": "audio/c/s/c134.ogg",
-    "durS": 1.627,
-    "peakDb": -14.05,
+    "durS": 1.633,
+    "peakDb": -16.01,
     "levelDb": [
-     -31.69,
-     -31.45
-    ]
+     -31.72,
+     -31.5
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -2.8,
+      -2.8,
+      -2.6,
+      2.6,
+      2.6,
+      5.6
+     ],
+     "keywordSpreadBeforeDb": 8.3,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c135",
@@ -71552,12 +73307,25 @@
      "object": "bags"
     },
     "file": "audio/c/s/c135.ogg",
-    "durS": 1.813,
-    "peakDb": -11.08,
+    "durS": 1.817,
+    "peakDb": -14.56,
     "levelDb": [
-     -31.88,
-     -31.59
-    ]
+     -31.95,
+     -31.7
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -5.6,
+      -5.6,
+      -0.4,
+      0.4,
+      0.4,
+      5.1
+     ],
+     "keywordSpreadBeforeDb": 10.7,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c136",
@@ -71569,12 +73337,25 @@
      "object": "socks"
     },
     "file": "audio/c/s/c136.ogg",
-    "durS": 1.782,
-    "peakDb": -14.1,
+    "durS": 1.79,
+    "peakDb": -15.07,
     "levelDb": [
-     -31.85,
-     -31.55
-    ]
+     -31.9,
+     -31.67
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -3.0,
+      -3.0,
+      -2.4,
+      2.4,
+      2.4,
+      7.9
+     ],
+     "keywordSpreadBeforeDb": 10.9,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c137",
@@ -71586,12 +73367,25 @@
      "object": "bags"
     },
     "file": "audio/c/s/c137.ogg",
-    "durS": 1.655,
-    "peakDb": -14.0,
+    "durS": 1.662,
+    "peakDb": -16.13,
     "levelDb": [
-     -31.87,
-     -31.56
-    ]
+     -31.94,
+     -31.66
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -4.9,
+      -4.9,
+      -1.1,
+      1.1,
+      1.1,
+      5.6
+     ],
+     "keywordSpreadBeforeDb": 10.5,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c138",
@@ -71603,12 +73397,25 @@
      "object": "mugs"
     },
     "file": "audio/c/s/c138.ogg",
-    "durS": 1.855,
-    "peakDb": -13.68,
+    "durS": 1.859,
+    "peakDb": -15.33,
     "levelDb": [
-     -31.8,
-     -31.51
-    ]
+     -31.91,
+     -31.62
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -2.2,
+      -2.2,
+      -1.7,
+      1.7,
+      1.7,
+      3.4
+     ],
+     "keywordSpreadBeforeDb": 5.6,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c139",
@@ -71620,12 +73427,25 @@
      "object": "pens"
     },
     "file": "audio/c/s/c139.ogg",
-    "durS": 1.834,
-    "peakDb": -13.71,
+    "durS": 1.839,
+    "peakDb": -15.77,
     "levelDb": [
-     -31.82,
-     -31.55
-    ]
+     -31.86,
+     -31.59
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -3.0,
+      -3.0,
+      -0.7,
+      0.7,
+      0.7,
+      4.4
+     ],
+     "keywordSpreadBeforeDb": 7.4,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c140",
@@ -71637,12 +73457,25 @@
      "object": "drums"
     },
     "file": "audio/c/s/c140.ogg",
-    "durS": 1.697,
-    "peakDb": -12.48,
+    "durS": 1.7,
+    "peakDb": -14.3,
     "levelDb": [
-     -31.8,
-     -31.51
-    ]
+     -31.84,
+     -31.57
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -2.5,
+      -2.5,
+      -0.5,
+      0.5,
+      0.5,
+      4.0
+     ],
+     "keywordSpreadBeforeDb": 6.5,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c141",
@@ -71654,12 +73487,25 @@
      "object": "plates"
     },
     "file": "audio/c/s/c141.ogg",
-    "durS": 1.74,
-    "peakDb": -14.04,
+    "durS": 1.748,
+    "peakDb": -15.51,
     "levelDb": [
-     -31.91,
-     -31.59
-    ]
+     -31.9,
+     -31.63
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -1.6,
+      -1.6,
+      -2.7,
+      1.6,
+      1.6,
+      6.5
+     ],
+     "keywordSpreadBeforeDb": 9.2,
+     "keywordSpreadAfterDb": 0.2
+    }
    },
    {
     "id": "c142",
@@ -71671,12 +73517,25 @@
      "object": "keys"
     },
     "file": "audio/c/s/c142.ogg",
-    "durS": 1.651,
-    "peakDb": -13.13,
+    "durS": 1.656,
+    "peakDb": -16.15,
     "levelDb": [
-     -31.98,
-     -31.68
-    ]
+     -31.91,
+     -31.67
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -4.9,
+      -4.9,
+      -1.9,
+      1.9,
+      1.9,
+      5.1
+     ],
+     "keywordSpreadBeforeDb": 10.0,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c143",
@@ -71688,12 +73547,25 @@
      "object": "socks"
     },
     "file": "audio/c/s/c143.ogg",
-    "durS": 1.765,
-    "peakDb": -14.09,
+    "durS": 1.775,
+    "peakDb": -15.96,
     "levelDb": [
-     -31.76,
-     -31.46
-    ]
+     -31.86,
+     -31.6
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -3.0,
+      -3.0,
+      -2.9,
+      2.9,
+      2.9,
+      7.4
+     ],
+     "keywordSpreadBeforeDb": 10.3,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c144",
@@ -71705,12 +73577,25 @@
      "object": "pens"
     },
     "file": "audio/c/s/c144.ogg",
-    "durS": 1.961,
-    "peakDb": -14.47,
+    "durS": 1.964,
+    "peakDb": -15.61,
     "levelDb": [
-     -31.75,
-     -31.45
-    ]
+     -31.82,
+     -31.55
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -2.2,
+      -2.2,
+      -3.6,
+      2.2,
+      2.2,
+      5.1
+     ],
+     "keywordSpreadBeforeDb": 8.7,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c145",
@@ -71722,12 +73607,25 @@
      "object": "socks"
     },
     "file": "audio/c/s/c145.ogg",
-    "durS": 1.778,
-    "peakDb": -12.0,
+    "durS": 1.788,
+    "peakDb": -14.12,
     "levelDb": [
-     -31.84,
-     -31.54
-    ]
+     -31.89,
+     -31.64
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -5.8,
+      -5.8,
+      -2.2,
+      2.2,
+      2.2,
+      6.5
+     ],
+     "keywordSpreadBeforeDb": 12.4,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c146",
@@ -71739,12 +73637,25 @@
      "object": "books"
     },
     "file": "audio/c/s/c146.ogg",
-    "durS": 1.78,
-    "peakDb": -13.24,
+    "durS": 1.79,
+    "peakDb": -15.88,
     "levelDb": [
-     -31.75,
-     -31.47
-    ]
+     -31.92,
+     -31.68
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -3.0,
+      -3.0,
+      -2.2,
+      2.2,
+      2.2,
+      6.2
+     ],
+     "keywordSpreadBeforeDb": 9.2,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c147",
@@ -71756,12 +73667,25 @@
      "object": "socks"
     },
     "file": "audio/c/s/c147.ogg",
-    "durS": 1.813,
-    "peakDb": -12.28,
+    "durS": 1.819,
+    "peakDb": -15.61,
     "levelDb": [
-     -31.82,
-     -31.52
-    ]
+     -31.9,
+     -31.67
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -3.9,
+      -3.9,
+      -1.2,
+      1.2,
+      1.2,
+      7.0
+     ],
+     "keywordSpreadBeforeDb": 10.9,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c148",
@@ -71773,12 +73697,25 @@
      "object": "plates"
     },
     "file": "audio/c/s/c148.ogg",
-    "durS": 1.691,
-    "peakDb": -14.87,
+    "durS": 1.696,
+    "peakDb": -17.11,
     "levelDb": [
-     -31.82,
-     -31.57
-    ]
+     -31.84,
+     -31.58
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -4.6,
+      -4.6,
+      -0.4,
+      0.4,
+      0.4,
+      4.5
+     ],
+     "keywordSpreadBeforeDb": 9.1,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c149",
@@ -71790,12 +73727,25 @@
      "object": "books"
     },
     "file": "audio/c/s/c149.ogg",
-    "durS": 1.638,
-    "peakDb": -13.28,
+    "durS": 1.64,
+    "peakDb": -15.48,
     "levelDb": [
-     -31.92,
-     -31.62
-    ]
+     -31.95,
+     -31.7
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -4.8,
+      -4.8,
+      -0.1,
+      0.1,
+      0.1,
+      3.9
+     ],
+     "keywordSpreadBeforeDb": 8.7,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c150",
@@ -71807,12 +73757,25 @@
      "object": "gloves"
     },
     "file": "audio/c/s/c150.ogg",
-    "durS": 1.71,
-    "peakDb": -13.04,
+    "durS": 1.718,
+    "peakDb": -16.04,
     "levelDb": [
-     -31.97,
-     -31.55
-    ]
+     -31.91,
+     -31.71
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -4.2,
+      -4.2,
+      0.1,
+      -0.1,
+      -0.1,
+      5.5
+     ],
+     "keywordSpreadBeforeDb": 9.6,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c151",
@@ -71824,12 +73787,25 @@
      "object": "keys"
     },
     "file": "audio/c/s/c151.ogg",
-    "durS": 1.778,
-    "peakDb": -12.43,
+    "durS": 1.884,
+    "peakDb": -15.42,
     "levelDb": [
-     -31.76,
-     -31.5
-    ]
+     -31.78,
+     -31.54
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -4.6,
+      -4.6,
+      -2.8,
+      2.8,
+      2.8,
+      5.2
+     ],
+     "keywordSpreadBeforeDb": 9.7,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c152",
@@ -71841,12 +73817,25 @@
      "object": "books"
     },
     "file": "audio/c/s/c152.ogg",
-    "durS": 1.73,
-    "peakDb": -13.26,
+    "durS": 1.735,
+    "peakDb": -14.99,
     "levelDb": [
-     -31.82,
-     -31.52
-    ]
+     -31.93,
+     -31.65
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -3.4,
+      -3.4,
+      -1.4,
+      1.4,
+      1.4,
+      3.2
+     ],
+     "keywordSpreadBeforeDb": 6.6,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c153",
@@ -71858,12 +73847,25 @@
      "object": "plates"
     },
     "file": "audio/c/s/c153.ogg",
-    "durS": 1.821,
-    "peakDb": -12.92,
+    "durS": 1.826,
+    "peakDb": -15.09,
     "levelDb": [
-     -31.89,
-     -31.6
-    ]
+     -31.92,
+     -31.67
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -4.4,
+      -4.4,
+      -3.1,
+      3.1,
+      3.1,
+      5.2
+     ],
+     "keywordSpreadBeforeDb": 9.5,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c154",
@@ -71875,12 +73877,25 @@
      "object": "plates"
     },
     "file": "audio/c/s/c154.ogg",
-    "durS": 1.696,
-    "peakDb": -15.83,
+    "durS": 1.698,
+    "peakDb": -15.78,
     "levelDb": [
      -31.85,
-     -31.56
-    ]
+     -31.6
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -3.1,
+      -3.1,
+      -4.1,
+      3.1,
+      3.1,
+      6.2
+     ],
+     "keywordSpreadBeforeDb": 10.4,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c155",
@@ -71892,12 +73907,25 @@
      "object": "pens"
     },
     "file": "audio/c/s/c155.ogg",
-    "durS": 1.642,
-    "peakDb": -12.25,
+    "durS": 1.646,
+    "peakDb": -14.68,
     "levelDb": [
-     -31.82,
-     -31.52
-    ]
+     -31.88,
+     -31.59
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -4.7,
+      -4.7,
+      -0.3,
+      0.3,
+      0.3,
+      1.4
+     ],
+     "keywordSpreadBeforeDb": 6.1,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c156",
@@ -71910,11 +73938,24 @@
     },
     "file": "audio/c/s/c156.ogg",
     "durS": 1.85,
-    "peakDb": -14.24,
+    "peakDb": -15.82,
     "levelDb": [
-     -31.82,
-     -31.53
-    ]
+     -31.86,
+     -31.6
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -2.2,
+      -2.2,
+      -2.6,
+      2.2,
+      2.2,
+      4.5
+     ],
+     "keywordSpreadBeforeDb": 7.1,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c157",
@@ -71926,12 +73967,25 @@
      "object": "drums"
     },
     "file": "audio/c/s/c157.ogg",
-    "durS": 2.069,
-    "peakDb": -15.49,
+    "durS": 2.075,
+    "peakDb": -15.52,
     "levelDb": [
-     -31.87,
-     -31.57
-    ]
+     -31.94,
+     -31.66
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -1.8,
+      -1.8,
+      -5.9,
+      1.8,
+      1.8,
+      3.9
+     ],
+     "keywordSpreadBeforeDb": 9.8,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c158",
@@ -71943,12 +73997,25 @@
      "object": "drums"
     },
     "file": "audio/c/s/c158.ogg",
-    "durS": 1.977,
-    "peakDb": -12.39,
+    "durS": 1.981,
+    "peakDb": -15.57,
     "levelDb": [
-     -31.85,
-     -31.56
-    ]
+     -31.89,
+     -31.63
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -2.8,
+      -2.8,
+      -1.5,
+      1.5,
+      1.5,
+      6.2
+     ],
+     "keywordSpreadBeforeDb": 9.0,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c159",
@@ -71960,12 +74027,25 @@
      "object": "mugs"
     },
     "file": "audio/c/s/c159.ogg",
-    "durS": 1.728,
-    "peakDb": -14.4,
+    "durS": 1.731,
+    "peakDb": -16.0,
     "levelDb": [
-     -31.83,
-     -31.55
-    ]
+     -31.89,
+     -31.61
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -3.3,
+      -3.3,
+      -1.8,
+      2.0,
+      2.0,
+      1.8
+     ],
+     "keywordSpreadBeforeDb": 5.3,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c160",
@@ -71977,12 +74057,25 @@
      "object": "drums"
     },
     "file": "audio/c/s/c160.ogg",
-    "durS": 1.72,
-    "peakDb": -12.76,
+    "durS": 1.724,
+    "peakDb": -16.01,
     "levelDb": [
      -31.91,
-     -31.61
-    ]
+     -31.63
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -6.2,
+      -6.2,
+      -0.2,
+      0.2,
+      0.2,
+      2.4
+     ],
+     "keywordSpreadBeforeDb": 8.6,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c161",
@@ -71994,12 +74087,25 @@
      "object": "books"
     },
     "file": "audio/c/s/c161.ogg",
-    "durS": 1.721,
-    "peakDb": -11.85,
+    "durS": 1.727,
+    "peakDb": -15.2,
     "levelDb": [
-     -31.85,
-     -31.56
-    ]
+     -31.98,
+     -31.75
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -5.3,
+      -5.3,
+      0.6,
+      -0.6,
+      -0.6,
+      5.8
+     ],
+     "keywordSpreadBeforeDb": 11.1,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c162",
@@ -72011,12 +74117,25 @@
      "object": "plates"
     },
     "file": "audio/c/s/c162.ogg",
-    "durS": 1.727,
-    "peakDb": -12.51,
+    "durS": 1.741,
+    "peakDb": -14.87,
     "levelDb": [
-     -31.85,
-     -31.55
-    ]
+     -31.74,
+     -31.49
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -5.1,
+      -5.1,
+      0.3,
+      -0.3,
+      -0.3,
+      4.7
+     ],
+     "keywordSpreadBeforeDb": 9.8,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c163",
@@ -72028,12 +74147,25 @@
      "object": "books"
     },
     "file": "audio/c/s/c163.ogg",
-    "durS": 1.675,
-    "peakDb": -13.99,
+    "durS": 1.68,
+    "peakDb": -15.98,
     "levelDb": [
-     -31.73,
-     -31.42
-    ]
+     -31.76,
+     -31.53
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -1.6,
+      -1.6,
+      -2.1,
+      1.6,
+      1.6,
+      6.6
+     ],
+     "keywordSpreadBeforeDb": 8.6,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c164",
@@ -72045,12 +74177,25 @@
      "object": "books"
     },
     "file": "audio/c/s/c164.ogg",
-    "durS": 1.591,
-    "peakDb": -14.35,
+    "durS": 1.681,
+    "peakDb": -16.75,
     "levelDb": [
-     -31.87,
-     -31.57
-    ]
+     -31.93,
+     -31.68
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -3.9,
+      -3.9,
+      -1.1,
+      1.1,
+      1.1,
+      7.6
+     ],
+     "keywordSpreadBeforeDb": 11.4,
+     "keywordSpreadAfterDb": 0.1
+    }
    },
    {
     "id": "c165",
@@ -72062,12 +74207,25 @@
      "object": "gloves"
     },
     "file": "audio/c/s/c165.ogg",
-    "durS": 1.932,
-    "peakDb": -12.4,
+    "durS": 1.937,
+    "peakDb": -14.88,
     "levelDb": [
-     -31.9,
-     -31.61
-    ]
+     -31.94,
+     -31.7
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -3.0,
+      -3.0,
+      -2.8,
+      2.8,
+      2.8,
+      6.1
+     ],
+     "keywordSpreadBeforeDb": 9.1,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c166",
@@ -72079,12 +74237,25 @@
      "object": "plates"
     },
     "file": "audio/c/s/c166.ogg",
-    "durS": 1.73,
-    "peakDb": -13.54,
+    "durS": 1.742,
+    "peakDb": -15.49,
     "levelDb": [
-     -31.82,
-     -31.55
-    ]
+     -31.86,
+     -31.62
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -2.6,
+      -2.6,
+      -0.7,
+      0.7,
+      0.7,
+      6.8
+     ],
+     "keywordSpreadBeforeDb": 9.4,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c167",
@@ -72096,12 +74267,25 @@
      "object": "lamps"
     },
     "file": "audio/c/s/c167.ogg",
-    "durS": 1.89,
-    "peakDb": -13.39,
+    "durS": 1.895,
+    "peakDb": -16.55,
     "levelDb": [
-     -31.92,
-     -31.62
-    ]
+     -31.91,
+     -31.63
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -3.6,
+      -3.6,
+      -1.9,
+      1.9,
+      1.9,
+      5.2
+     ],
+     "keywordSpreadBeforeDb": 8.8,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c168",
@@ -72113,12 +74297,25 @@
      "object": "mugs"
     },
     "file": "audio/c/s/c168.ogg",
-    "durS": 1.826,
-    "peakDb": -12.84,
+    "durS": 1.829,
+    "peakDb": -15.16,
     "levelDb": [
-     -31.8,
-     -31.51
-    ]
+     -31.92,
+     -31.65
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -4.8,
+      -4.8,
+      -0.4,
+      0.4,
+      0.4,
+      0.5
+     ],
+     "keywordSpreadBeforeDb": 5.4,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c169",
@@ -72130,12 +74327,25 @@
      "object": "socks"
     },
     "file": "audio/c/s/c169.ogg",
-    "durS": 1.613,
-    "peakDb": -12.87,
+    "durS": 1.625,
+    "peakDb": -15.61,
     "levelDb": [
-     -31.94,
-     -31.58
-    ]
+     -32.03,
+     -31.76
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -4.6,
+      -4.6,
+      -2.0,
+      2.0,
+      2.0,
+      6.0
+     ],
+     "keywordSpreadBeforeDb": 10.6,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c170",
@@ -72147,12 +74357,25 @@
      "object": "gloves"
     },
     "file": "audio/c/s/c170.ogg",
-    "durS": 1.7,
-    "peakDb": -12.78,
+    "durS": 1.705,
+    "peakDb": -15.67,
     "levelDb": [
-     -31.76,
-     -31.48
-    ]
+     -31.82,
+     -31.55
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -5.1,
+      -5.1,
+      -0.5,
+      0.5,
+      0.5,
+      2.7
+     ],
+     "keywordSpreadBeforeDb": 7.8,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c171",
@@ -72164,12 +74387,25 @@
      "object": "socks"
     },
     "file": "audio/c/s/c171.ogg",
-    "durS": 1.756,
-    "peakDb": -15.03,
+    "durS": 1.767,
+    "peakDb": -14.75,
     "levelDb": [
-     -31.82,
-     -31.52
-    ]
+     -31.93,
+     -31.64
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -4.1,
+      -4.1,
+      -3.7,
+      3.7,
+      3.7,
+      5.1
+     ],
+     "keywordSpreadBeforeDb": 9.1,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c172",
@@ -72181,12 +74417,25 @@
      "object": "bags"
     },
     "file": "audio/c/s/c172.ogg",
-    "durS": 1.664,
-    "peakDb": -13.15,
+    "durS": 1.67,
+    "peakDb": -16.3,
     "levelDb": [
-     -31.84,
-     -31.53
-    ]
+     -31.93,
+     -31.67
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -4.6,
+      -4.6,
+      0.3,
+      -0.3,
+      -0.3,
+      3.8
+     ],
+     "keywordSpreadBeforeDb": 8.4,
+     "keywordSpreadAfterDb": 0.1
+    }
    },
    {
     "id": "c173",
@@ -72198,12 +74447,25 @@
      "object": "keys"
     },
     "file": "audio/c/s/c173.ogg",
-    "durS": 1.682,
-    "peakDb": -12.02,
+    "durS": 1.687,
+    "peakDb": -15.36,
     "levelDb": [
-     -31.92,
-     -31.63
-    ]
+     -31.94,
+     -31.7
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -6.9,
+      -6.9,
+      0.6,
+      -0.6,
+      -0.6,
+      2.6
+     ],
+     "keywordSpreadBeforeDb": 9.5,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c174",
@@ -72215,12 +74477,25 @@
      "object": "socks"
     },
     "file": "audio/c/s/c174.ogg",
-    "durS": 1.911,
-    "peakDb": -13.66,
+    "durS": 1.922,
+    "peakDb": -14.84,
     "levelDb": [
-     -31.78,
-     -31.49
-    ]
+     -31.85,
+     -31.58
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -2.3,
+      -2.3,
+      -2.2,
+      2.2,
+      2.2,
+      6.7
+     ],
+     "keywordSpreadBeforeDb": 9.0,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c175",
@@ -72232,12 +74507,25 @@
      "object": "drums"
     },
     "file": "audio/c/s/c175.ogg",
-    "durS": 1.925,
-    "peakDb": -14.11,
+    "durS": 1.928,
+    "peakDb": -15.69,
     "levelDb": [
-     -31.91,
-     -31.59
-    ]
+     -31.93,
+     -31.65
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -0.9,
+      -0.9,
+      -2.4,
+      0.9,
+      0.9,
+      5.0
+     ],
+     "keywordSpreadBeforeDb": 7.4,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c176",
@@ -72249,12 +74537,25 @@
      "object": "keys"
     },
     "file": "audio/c/s/c176.ogg",
-    "durS": 1.771,
-    "peakDb": -13.24,
+    "durS": 1.775,
+    "peakDb": -15.53,
     "levelDb": [
-     -31.89,
-     -31.6
-    ]
+     -31.94,
+     -31.68
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -5.7,
+      -5.7,
+      -1.4,
+      1.4,
+      1.4,
+      2.1
+     ],
+     "keywordSpreadBeforeDb": 7.8,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c177",
@@ -72266,12 +74567,25 @@
      "object": "keys"
     },
     "file": "audio/c/s/c177.ogg",
-    "durS": 1.745,
-    "peakDb": -14.21,
+    "durS": 1.863,
+    "peakDb": -16.34,
     "levelDb": [
-     -31.82,
-     -31.55
-    ]
+     -31.85,
+     -31.59
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -3.5,
+      -3.5,
+      -1.7,
+      1.7,
+      1.7,
+      5.4
+     ],
+     "keywordSpreadBeforeDb": 8.9,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c178",
@@ -72283,12 +74597,25 @@
      "object": "pens"
     },
     "file": "audio/c/s/c178.ogg",
-    "durS": 1.741,
-    "peakDb": -13.29,
+    "durS": 1.747,
+    "peakDb": -16.48,
     "levelDb": [
-     -31.92,
-     -31.6
-    ]
+     -31.9,
+     -31.62
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -3.2,
+      -3.2,
+      -1.4,
+      1.4,
+      1.4,
+      4.0
+     ],
+     "keywordSpreadBeforeDb": 7.3,
+     "keywordSpreadAfterDb": 0.2
+    }
    },
    {
     "id": "c179",
@@ -72300,12 +74627,25 @@
      "object": "drums"
     },
     "file": "audio/c/s/c179.ogg",
-    "durS": 1.767,
-    "peakDb": -13.64,
+    "durS": 1.772,
+    "peakDb": -16.47,
     "levelDb": [
      -31.93,
-     -31.61
-    ]
+     -31.66
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -3.3,
+      -3.3,
+      -1.4,
+      1.4,
+      1.4,
+      3.6
+     ],
+     "keywordSpreadBeforeDb": 6.9,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c180",
@@ -72317,12 +74657,25 @@
      "object": "gloves"
     },
     "file": "audio/c/s/c180.ogg",
-    "durS": 1.73,
-    "peakDb": -11.06,
+    "durS": 1.737,
+    "peakDb": -14.29,
     "levelDb": [
-     -31.82,
-     -31.54
-    ]
+     -31.85,
+     -31.58
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -5.8,
+      -5.8,
+      1.0,
+      -1.0,
+      -1.0,
+      3.5
+     ],
+     "keywordSpreadBeforeDb": 9.3,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c181",
@@ -72334,12 +74687,25 @@
      "object": "socks"
     },
     "file": "audio/c/s/c181.ogg",
-    "durS": 1.622,
-    "peakDb": -13.7,
+    "durS": 1.629,
+    "peakDb": -16.28,
     "levelDb": [
-     -31.72,
-     -31.45
-    ]
+     -31.79,
+     -31.52
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -5.0,
+      -5.0,
+      0.2,
+      -0.2,
+      -0.2,
+      3.0
+     ],
+     "keywordSpreadBeforeDb": 8.0,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c182",
@@ -72351,12 +74717,25 @@
      "object": "books"
     },
     "file": "audio/c/s/c182.ogg",
-    "durS": 1.817,
-    "peakDb": -13.18,
+    "durS": 1.822,
+    "peakDb": -15.27,
     "levelDb": [
-     -31.64,
-     -31.36
-    ]
+     -31.83,
+     -31.58
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -1.6,
+      -1.6,
+      -2.9,
+      1.6,
+      1.6,
+      6.4
+     ],
+     "keywordSpreadBeforeDb": 9.3,
+     "keywordSpreadAfterDb": 0.1
+    }
    },
    {
     "id": "c183",
@@ -72368,12 +74747,25 @@
      "object": "drums"
     },
     "file": "audio/c/s/c183.ogg",
-    "durS": 1.768,
-    "peakDb": -13.51,
+    "durS": 1.773,
+    "peakDb": -16.12,
     "levelDb": [
      -31.86,
-     -31.54
-    ]
+     -31.58
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -3.4,
+      -3.4,
+      -1.8,
+      1.8,
+      1.8,
+      3.7
+     ],
+     "keywordSpreadBeforeDb": 7.1,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c184",
@@ -72385,12 +74777,25 @@
      "object": "books"
     },
     "file": "audio/c/s/c184.ogg",
-    "durS": 1.849,
-    "peakDb": -13.24,
+    "durS": 1.854,
+    "peakDb": -15.71,
     "levelDb": [
-     -31.82,
-     -31.52
-    ]
+     -31.86,
+     -31.62
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -4.9,
+      -4.9,
+      -2.8,
+      2.8,
+      2.8,
+      4.9
+     ],
+     "keywordSpreadBeforeDb": 9.7,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c185",
@@ -72402,12 +74807,25 @@
      "object": "mugs"
     },
     "file": "audio/c/s/c185.ogg",
-    "durS": 1.735,
-    "peakDb": -11.97,
+    "durS": 1.741,
+    "peakDb": -14.18,
     "levelDb": [
-     -31.8,
-     -31.51
-    ]
+     -31.84,
+     -31.56
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -2.4,
+      -2.4,
+      -3.5,
+      2.4,
+      2.4,
+      4.6
+     ],
+     "keywordSpreadBeforeDb": 8.1,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c186",
@@ -72419,12 +74837,25 @@
      "object": "mugs"
     },
     "file": "audio/c/s/c186.ogg",
-    "durS": 1.653,
-    "peakDb": -12.67,
+    "durS": 1.658,
+    "peakDb": -15.07,
     "levelDb": [
-     -31.82,
-     -31.53
-    ]
+     -31.84,
+     -31.6
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -5.5,
+      -5.5,
+      2.1,
+      -1.2,
+      -1.2,
+      1.2
+     ],
+     "keywordSpreadBeforeDb": 7.7,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c187",
@@ -72436,12 +74867,25 @@
      "object": "plates"
     },
     "file": "audio/c/s/c187.ogg",
-    "durS": 1.873,
-    "peakDb": -13.83,
+    "durS": 1.877,
+    "peakDb": -14.84,
     "levelDb": [
-     -31.75,
-     -31.44
-    ]
+     -31.85,
+     -31.58
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -0.9,
+      -0.9,
+      -2.6,
+      0.9,
+      0.9,
+      5.8
+     ],
+     "keywordSpreadBeforeDb": 8.5,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c188",
@@ -72453,12 +74897,25 @@
      "object": "keys"
     },
     "file": "audio/c/s/c188.ogg",
-    "durS": 1.662,
-    "peakDb": -13.91,
+    "durS": 1.665,
+    "peakDb": -16.3,
     "levelDb": [
-     -31.89,
+     -31.88,
      -31.62
-    ]
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -4.5,
+      -4.5,
+      -1.1,
+      1.1,
+      1.1,
+      3.6
+     ],
+     "keywordSpreadBeforeDb": 8.0,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c189",
@@ -72470,12 +74927,25 @@
      "object": "pens"
     },
     "file": "audio/c/s/c189.ogg",
-    "durS": 1.694,
-    "peakDb": -11.38,
+    "durS": 1.7,
+    "peakDb": -14.95,
     "levelDb": [
-     -31.83,
-     -31.53
-    ]
+     -31.91,
+     -31.63
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -7.2,
+      -7.2,
+      -0.2,
+      0.2,
+      0.2,
+      1.8
+     ],
+     "keywordSpreadBeforeDb": 9.0,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c190",
@@ -72487,12 +74957,25 @@
      "object": "keys"
     },
     "file": "audio/c/s/c190.ogg",
-    "durS": 1.554,
-    "peakDb": -13.01,
+    "durS": 1.56,
+    "peakDb": -15.93,
     "levelDb": [
-     -31.85,
-     -31.56
-    ]
+     -31.92,
+     -31.68
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -7.3,
+      -7.3,
+      0.8,
+      -0.8,
+      -0.8,
+      2.1
+     ],
+     "keywordSpreadBeforeDb": 9.4,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c191",
@@ -72504,12 +74987,25 @@
      "object": "pens"
     },
     "file": "audio/c/s/c191.ogg",
-    "durS": 1.856,
-    "peakDb": -12.74,
+    "durS": 1.861,
+    "peakDb": -15.32,
     "levelDb": [
-     -31.94,
-     -31.65
-    ]
+     -31.89,
+     -31.62
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -5.4,
+      -5.4,
+      -0.9,
+      0.9,
+      0.9,
+      1.8
+     ],
+     "keywordSpreadBeforeDb": 7.2,
+     "keywordSpreadAfterDb": 0.1
+    }
    },
    {
     "id": "c192",
@@ -72521,12 +75017,25 @@
      "object": "drums"
     },
     "file": "audio/c/s/c192.ogg",
-    "durS": 1.768,
-    "peakDb": -13.43,
+    "durS": 1.773,
+    "peakDb": -16.2,
     "levelDb": [
-     -31.82,
+     -31.79,
      -31.51
-    ]
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -4.7,
+      -4.7,
+      0.0,
+      -0.0,
+      -0.0,
+      0.9
+     ],
+     "keywordSpreadBeforeDb": 5.6,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c193",
@@ -72538,12 +75047,25 @@
      "object": "pens"
     },
     "file": "audio/c/s/c193.ogg",
-    "durS": 1.842,
-    "peakDb": -12.52,
+    "durS": 1.848,
+    "peakDb": -15.6,
     "levelDb": [
-     -31.86,
-     -31.57
-    ]
+     -31.85,
+     -31.59
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -5.5,
+      -5.5,
+      -1.5,
+      1.5,
+      1.5,
+      2.7
+     ],
+     "keywordSpreadBeforeDb": 8.2,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c194",
@@ -72555,12 +75077,25 @@
      "object": "socks"
     },
     "file": "audio/c/s/c194.ogg",
-    "durS": 1.697,
-    "peakDb": -10.96,
+    "durS": 1.701,
+    "peakDb": -13.36,
     "levelDb": [
-     -31.88,
-     -31.59
-    ]
+     -31.91,
+     -31.63
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -4.0,
+      -4.0,
+      0.0,
+      -0.0,
+      -0.0,
+      5.3
+     ],
+     "keywordSpreadBeforeDb": 9.3,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c195",
@@ -72572,12 +75107,25 @@
      "object": "pens"
     },
     "file": "audio/c/s/c195.ogg",
-    "durS": 1.782,
-    "peakDb": -13.04,
+    "durS": 1.79,
+    "peakDb": -15.44,
     "levelDb": [
-     -32.0,
-     -31.69
-    ]
+     -31.87,
+     -31.61
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -3.6,
+      -3.6,
+      -1.8,
+      1.8,
+      1.8,
+      3.9
+     ],
+     "keywordSpreadBeforeDb": 7.5,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c196",
@@ -72589,12 +75137,25 @@
      "object": "gloves"
     },
     "file": "audio/c/s/c196.ogg",
-    "durS": 1.776,
-    "peakDb": -13.95,
+    "durS": 1.786,
+    "peakDb": -16.07,
     "levelDb": [
-     -31.79,
-     -31.53
-    ]
+     -31.83,
+     -31.58
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -1.8,
+      -1.8,
+      -0.6,
+      0.6,
+      0.6,
+      6.5
+     ],
+     "keywordSpreadBeforeDb": 8.3,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c197",
@@ -72606,12 +75167,25 @@
      "object": "socks"
     },
     "file": "audio/c/s/c197.ogg",
-    "durS": 1.781,
-    "peakDb": -14.1,
+    "durS": 1.785,
+    "peakDb": -16.72,
     "levelDb": [
-     -31.93,
-     -31.63
-    ]
+     -31.96,
+     -31.7
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -5.1,
+      -5.1,
+      -0.1,
+      0.1,
+      0.1,
+      4.9
+     ],
+     "keywordSpreadBeforeDb": 10.0,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c198",
@@ -72623,12 +75197,25 @@
      "object": "lamps"
     },
     "file": "audio/c/s/c198.ogg",
-    "durS": 1.629,
-    "peakDb": -11.91,
+    "durS": 1.634,
+    "peakDb": -14.05,
     "levelDb": [
-     -31.83,
-     -31.54
-    ]
+     -31.86,
+     -31.6
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -3.3,
+      -3.3,
+      1.4,
+      -1.4,
+      -1.4,
+      3.2
+     ],
+     "keywordSpreadBeforeDb": 6.5,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c199",
@@ -72640,12 +75227,25 @@
      "object": "lamps"
     },
     "file": "audio/c/s/c199.ogg",
-    "durS": 1.765,
-    "peakDb": -13.75,
+    "durS": 1.771,
+    "peakDb": -16.32,
     "levelDb": [
-     -31.81,
-     -31.46
-    ]
+     -31.87,
+     -31.57
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -2.3,
+      -2.3,
+      -0.8,
+      0.8,
+      0.8,
+      4.2
+     ],
+     "keywordSpreadBeforeDb": 6.5,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c200",
@@ -72657,12 +75257,25 @@
      "object": "gloves"
     },
     "file": "audio/c/s/c200.ogg",
-    "durS": 1.824,
-    "peakDb": -12.89,
+    "durS": 1.829,
+    "peakDb": -15.16,
     "levelDb": [
-     -31.9,
-     -31.58
-    ]
+     -31.86,
+     -31.57
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -3.0,
+      -3.0,
+      -0.1,
+      0.1,
+      0.1,
+      4.7
+     ],
+     "keywordSpreadBeforeDb": 7.7,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c201",
@@ -72674,12 +75287,25 @@
      "object": "bags"
     },
     "file": "audio/c/s/c201.ogg",
-    "durS": 1.825,
-    "peakDb": -13.07,
+    "durS": 1.836,
+    "peakDb": -15.51,
     "levelDb": [
-     -31.8,
-     -31.56
-    ]
+     -31.86,
+     -31.62
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -2.2,
+      -2.2,
+      -2.5,
+      2.2,
+      2.2,
+      7.5
+     ],
+     "keywordSpreadBeforeDb": 10.0,
+     "keywordSpreadAfterDb": 0.1
+    }
    },
    {
     "id": "c202",
@@ -72691,12 +75317,25 @@
      "object": "keys"
     },
     "file": "audio/c/s/c202.ogg",
-    "durS": 1.924,
-    "peakDb": -12.8,
+    "durS": 1.925,
+    "peakDb": -14.62,
     "levelDb": [
-     -31.78,
-     -31.49
-    ]
+     -31.83,
+     -31.58
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -2.3,
+      -2.3,
+      -2.6,
+      2.3,
+      2.3,
+      7.1
+     ],
+     "keywordSpreadBeforeDb": 9.6,
+     "keywordSpreadAfterDb": 0.1
+    }
    },
    {
     "id": "c203",
@@ -72708,12 +75347,25 @@
      "object": "books"
     },
     "file": "audio/c/s/c203.ogg",
-    "durS": 1.643,
-    "peakDb": -13.85,
+    "durS": 1.731,
+    "peakDb": -17.35,
     "levelDb": [
-     -31.84,
-     -31.54
-    ]
+     -31.91,
+     -31.66
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -5.9,
+      -5.9,
+      1.1,
+      -1.1,
+      -1.1,
+      6.4
+     ],
+     "keywordSpreadBeforeDb": 12.3,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c204",
@@ -72725,12 +75377,25 @@
      "object": "gloves"
     },
     "file": "audio/c/s/c204.ogg",
-    "durS": 1.855,
-    "peakDb": -12.06,
+    "durS": 1.862,
+    "peakDb": -15.95,
     "levelDb": [
      -31.9,
-     -31.61
-    ]
+     -31.63
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -6.1,
+      -6.1,
+      0.4,
+      -0.4,
+      -0.4,
+      2.8
+     ],
+     "keywordSpreadBeforeDb": 8.9,
+     "keywordSpreadAfterDb": 0.2
+    }
    },
    {
     "id": "c205",
@@ -72742,12 +75407,25 @@
      "object": "socks"
     },
     "file": "audio/c/s/c205.ogg",
-    "durS": 1.802,
-    "peakDb": -12.29,
+    "durS": 1.813,
+    "peakDb": -15.26,
     "levelDb": [
-     -31.94,
-     -31.65
-    ]
+     -31.96,
+     -31.71
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -5.2,
+      -5.2,
+      0.9,
+      -0.9,
+      -0.9,
+      6.0
+     ],
+     "keywordSpreadBeforeDb": 11.1,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c206",
@@ -72759,12 +75437,25 @@
      "object": "books"
     },
     "file": "audio/c/s/c206.ogg",
-    "durS": 1.725,
-    "peakDb": -13.87,
+    "durS": 1.732,
+    "peakDb": -16.22,
     "levelDb": [
-     -31.83,
-     -31.54
-    ]
+     -31.8,
+     -31.53
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -2.9,
+      -2.9,
+      -1.1,
+      1.1,
+      1.1,
+      7.1
+     ],
+     "keywordSpreadBeforeDb": 10.0,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c207",
@@ -72776,12 +75467,25 @@
      "object": "books"
     },
     "file": "audio/c/s/c207.ogg",
-    "durS": 1.737,
-    "peakDb": -11.87,
+    "durS": 1.743,
+    "peakDb": -14.8,
     "levelDb": [
-     -31.88,
-     -31.58
-    ]
+     -31.89,
+     -31.68
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -4.9,
+      -4.9,
+      -1.2,
+      1.2,
+      1.2,
+      5.6
+     ],
+     "keywordSpreadBeforeDb": 10.5,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c208",
@@ -72793,12 +75497,25 @@
      "object": "socks"
     },
     "file": "audio/c/s/c208.ogg",
-    "durS": 1.613,
-    "peakDb": -12.48,
+    "durS": 1.623,
+    "peakDb": -15.75,
     "levelDb": [
-     -31.82,
-     -31.53
-    ]
+     -31.96,
+     -31.72
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -6.2,
+      -6.2,
+      0.6,
+      -0.6,
+      -0.6,
+      4.7
+     ],
+     "keywordSpreadBeforeDb": 11.0,
+     "keywordSpreadAfterDb": 0.1
+    }
    },
    {
     "id": "c209",
@@ -72810,12 +75527,25 @@
      "object": "keys"
     },
     "file": "audio/c/s/c209.ogg",
-    "durS": 1.648,
-    "peakDb": -12.39,
+    "durS": 1.652,
+    "peakDb": -15.79,
     "levelDb": [
-     -31.81,
-     -31.53
-    ]
+     -31.85,
+     -31.6
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -4.6,
+      -4.6,
+      -2.0,
+      2.0,
+      2.0,
+      5.7
+     ],
+     "keywordSpreadBeforeDb": 10.4,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c210",
@@ -72827,12 +75557,25 @@
      "object": "lamps"
     },
     "file": "audio/c/s/c210.ogg",
-    "durS": 1.789,
-    "peakDb": -12.71,
+    "durS": 1.794,
+    "peakDb": -14.71,
     "levelDb": [
-     -31.85,
-     -31.54
-    ]
+     -31.77,
+     -31.48
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -2.8,
+      -2.8,
+      -0.2,
+      0.2,
+      0.2,
+      3.6
+     ],
+     "keywordSpreadBeforeDb": 6.4,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c211",
@@ -72844,12 +75587,25 @@
      "object": "books"
     },
     "file": "audio/c/s/c211.ogg",
-    "durS": 1.574,
-    "peakDb": -13.68,
+    "durS": 1.581,
+    "peakDb": -16.08,
     "levelDb": [
-     -32.04,
-     -31.77
-    ]
+     -31.96,
+     -31.73
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -5.0,
+      -5.0,
+      1.0,
+      -1.0,
+      -1.0,
+      4.5
+     ],
+     "keywordSpreadBeforeDb": 9.5,
+     "keywordSpreadAfterDb": 0.1
+    }
    },
    {
     "id": "c212",
@@ -72861,12 +75617,25 @@
      "object": "bags"
     },
     "file": "audio/c/s/c212.ogg",
-    "durS": 1.801,
-    "peakDb": -14.12,
+    "durS": 1.807,
+    "peakDb": -15.33,
     "levelDb": [
-     -31.76,
-     -31.46
-    ]
+     -31.91,
+     -31.63
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -3.0,
+      -3.0,
+      -2.5,
+      2.5,
+      2.5,
+      6.9
+     ],
+     "keywordSpreadBeforeDb": 9.8,
+     "keywordSpreadAfterDb": 0.1
+    }
    },
    {
     "id": "c213",
@@ -72878,12 +75647,25 @@
      "object": "gloves"
     },
     "file": "audio/c/s/c213.ogg",
-    "durS": 1.757,
-    "peakDb": -13.66,
+    "durS": 1.762,
+    "peakDb": -16.64,
     "levelDb": [
-     -31.73,
-     -31.45
-    ]
+     -31.91,
+     -31.63
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -6.2,
+      -6.2,
+      -0.8,
+      0.8,
+      0.8,
+      2.1
+     ],
+     "keywordSpreadBeforeDb": 8.3,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c214",
@@ -72895,12 +75677,25 @@
      "object": "socks"
     },
     "file": "audio/c/s/c214.ogg",
-    "durS": 1.71,
-    "peakDb": -12.81,
+    "durS": 1.719,
+    "peakDb": -15.15,
     "levelDb": [
-     -31.85,
-     -31.56
-    ]
+     -31.94,
+     -31.68
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -2.9,
+      -2.9,
+      -3.3,
+      2.9,
+      2.9,
+      7.7
+     ],
+     "keywordSpreadBeforeDb": 11.1,
+     "keywordSpreadAfterDb": 0.2
+    }
    },
    {
     "id": "c215",
@@ -72912,12 +75707,25 @@
      "object": "bags"
     },
     "file": "audio/c/s/c215.ogg",
-    "durS": 1.576,
-    "peakDb": -13.0,
+    "durS": 1.583,
+    "peakDb": -16.09,
     "levelDb": [
-     -31.76,
-     -31.47
-    ]
+     -31.94,
+     -31.69
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -6.5,
+      -6.5,
+      0.4,
+      -0.4,
+      -0.4,
+      2.9
+     ],
+     "keywordSpreadBeforeDb": 9.4,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c216",
@@ -72929,12 +75737,25 @@
      "object": "mugs"
     },
     "file": "audio/c/s/c216.ogg",
-    "durS": 1.892,
-    "peakDb": -12.37,
+    "durS": 1.896,
+    "peakDb": -15.04,
     "levelDb": [
-     -31.93,
-     -31.64
-    ]
+     -31.95,
+     -31.69
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -3.4,
+      -3.4,
+      -2.1,
+      2.1,
+      2.1,
+      3.5
+     ],
+     "keywordSpreadBeforeDb": 7.0,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c217",
@@ -72946,12 +75767,25 @@
      "object": "keys"
     },
     "file": "audio/c/s/c217.ogg",
-    "durS": 1.627,
-    "peakDb": -13.92,
+    "durS": 1.629,
+    "peakDb": -15.32,
     "levelDb": [
-     -31.99,
-     -31.69
-    ]
+     -31.9,
+     -31.65
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -1.9,
+      -1.9,
+      -2.9,
+      1.9,
+      1.9,
+      5.2
+     ],
+     "keywordSpreadBeforeDb": 8.1,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c218",
@@ -72963,12 +75797,25 @@
      "object": "lamps"
     },
     "file": "audio/c/s/c218.ogg",
-    "durS": 1.687,
-    "peakDb": -12.73,
+    "durS": 1.699,
+    "peakDb": -15.69,
     "levelDb": [
-     -31.91,
+     -31.88,
      -31.62
-    ]
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -6.4,
+      -6.4,
+      1.1,
+      -1.1,
+      -1.1,
+      1.7
+     ],
+     "keywordSpreadBeforeDb": 8.1,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c219",
@@ -72980,12 +75827,25 @@
      "object": "keys"
     },
     "file": "audio/c/s/c219.ogg",
-    "durS": 1.562,
-    "peakDb": -12.94,
+    "durS": 1.644,
+    "peakDb": -16.06,
     "levelDb": [
-     -31.86,
-     -31.58
-    ]
+     -31.87,
+     -31.63
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -5.6,
+      -5.6,
+      -1.1,
+      1.1,
+      1.1,
+      4.0
+     ],
+     "keywordSpreadBeforeDb": 9.6,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c220",
@@ -72997,12 +75857,25 @@
      "object": "mugs"
     },
     "file": "audio/c/s/c220.ogg",
-    "durS": 1.872,
-    "peakDb": -14.42,
+    "durS": 1.875,
+    "peakDb": -15.04,
     "levelDb": [
-     -31.76,
-     -31.46
-    ]
+     -31.83,
+     -31.54
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -2.4,
+      -2.4,
+      -3.5,
+      2.4,
+      2.4,
+      2.6
+     ],
+     "keywordSpreadBeforeDb": 6.1,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c221",
@@ -73014,12 +75887,25 @@
      "object": "bags"
     },
     "file": "audio/c/s/c221.ogg",
-    "durS": 1.847,
-    "peakDb": -12.17,
+    "durS": 1.855,
+    "peakDb": -16.23,
     "levelDb": [
-     -31.89,
-     -31.64
-    ]
+     -32.04,
+     -31.77
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -6.7,
+      -6.7,
+      -0.5,
+      0.5,
+      0.5,
+      4.4
+     ],
+     "keywordSpreadBeforeDb": 11.1,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c222",
@@ -73031,12 +75917,25 @@
      "object": "plates"
     },
     "file": "audio/c/s/c222.ogg",
-    "durS": 1.655,
-    "peakDb": -13.31,
+    "durS": 1.66,
+    "peakDb": -15.25,
     "levelDb": [
-     -31.93,
-     -31.57
-    ]
+     -31.85,
+     -31.61
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -3.2,
+      -3.2,
+      -2.9,
+      2.9,
+      2.9,
+      5.4
+     ],
+     "keywordSpreadBeforeDb": 8.6,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c223",
@@ -73048,12 +75947,25 @@
      "object": "mugs"
     },
     "file": "audio/c/s/c223.ogg",
-    "durS": 1.712,
-    "peakDb": -14.15,
+    "durS": 1.715,
+    "peakDb": -16.45,
     "levelDb": [
-     -31.93,
+     -31.94,
      -31.65
-    ]
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -4.2,
+      -4.2,
+      -0.5,
+      1.3,
+      1.3,
+      0.5
+     ],
+     "keywordSpreadBeforeDb": 5.6,
+     "keywordSpreadAfterDb": 0.2
+    }
    },
    {
     "id": "c224",
@@ -73065,12 +75977,25 @@
      "object": "drums"
     },
     "file": "audio/c/s/c224.ogg",
-    "durS": 1.786,
-    "peakDb": -13.66,
+    "durS": 1.79,
+    "peakDb": -15.58,
     "levelDb": [
-     -31.88,
-     -31.54
-    ]
+     -31.91,
+     -31.61
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -2.2,
+      -2.2,
+      -3.3,
+      2.2,
+      2.2,
+      4.2
+     ],
+     "keywordSpreadBeforeDb": 7.5,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c225",
@@ -73082,12 +76007,25 @@
      "object": "mugs"
     },
     "file": "audio/c/s/c225.ogg",
-    "durS": 1.798,
-    "peakDb": -12.09,
+    "durS": 1.803,
+    "peakDb": -15.64,
     "levelDb": [
      -31.89,
-     -31.6
-    ]
+     -31.63
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -6.0,
+      -6.0,
+      -0.7,
+      0.7,
+      0.7,
+      1.5
+     ],
+     "keywordSpreadBeforeDb": 7.4,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c226",
@@ -73099,12 +76037,25 @@
      "object": "books"
     },
     "file": "audio/c/s/c226.ogg",
-    "durS": 1.698,
-    "peakDb": -13.51,
+    "durS": 1.7,
+    "peakDb": -16.15,
     "levelDb": [
-     -31.76,
-     -31.5
-    ]
+     -31.78,
+     -31.54
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -3.7,
+      -3.7,
+      0.5,
+      -0.5,
+      -0.5,
+      6.2
+     ],
+     "keywordSpreadBeforeDb": 9.9,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c227",
@@ -73116,12 +76067,25 @@
      "object": "keys"
     },
     "file": "audio/c/s/c227.ogg",
-    "durS": 1.723,
-    "peakDb": -12.85,
+    "durS": 1.728,
+    "peakDb": -15.39,
     "levelDb": [
-     -31.84,
-     -31.54
-    ]
+     -31.88,
+     -31.6
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -4.3,
+      -4.3,
+      -1.5,
+      1.5,
+      1.5,
+      3.5
+     ],
+     "keywordSpreadBeforeDb": 7.8,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c228",
@@ -73133,12 +76097,25 @@
      "object": "keys"
     },
     "file": "audio/c/s/c228.ogg",
-    "durS": 1.677,
-    "peakDb": -13.2,
+    "durS": 1.684,
+    "peakDb": -15.99,
     "levelDb": [
-     -31.92,
-     -31.67
-    ]
+     -31.95,
+     -31.68
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -5.1,
+      -5.1,
+      -0.5,
+      0.5,
+      0.5,
+      4.0
+     ],
+     "keywordSpreadBeforeDb": 9.1,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c229",
@@ -73150,12 +76127,25 @@
      "object": "gloves"
     },
     "file": "audio/c/s/c229.ogg",
-    "durS": 1.925,
-    "peakDb": -13.48,
+    "durS": 1.928,
+    "peakDb": -16.09,
     "levelDb": [
-     -31.74,
-     -31.46
-    ]
+     -31.81,
+     -31.55
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -2.7,
+      -2.7,
+      -2.0,
+      2.0,
+      2.0,
+      5.6
+     ],
+     "keywordSpreadBeforeDb": 8.3,
+     "keywordSpreadAfterDb": 0.4
+    }
    },
    {
     "id": "c230",
@@ -73167,12 +76157,25 @@
      "object": "lamps"
     },
     "file": "audio/c/s/c230.ogg",
-    "durS": 1.708,
-    "peakDb": -12.7,
+    "durS": 1.716,
+    "peakDb": -14.55,
     "levelDb": [
-     -31.81,
-     -31.49
-    ]
+     -31.94,
+     -31.58
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -3.0,
+      -3.0,
+      -0.7,
+      0.7,
+      0.7,
+      3.8
+     ],
+     "keywordSpreadBeforeDb": 6.8,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c231",
@@ -73184,12 +76187,25 @@
      "object": "bags"
     },
     "file": "audio/c/s/c231.ogg",
-    "durS": 1.823,
-    "peakDb": -14.29,
+    "durS": 1.826,
+    "peakDb": -15.36,
     "levelDb": [
-     -31.77,
-     -31.49
-    ]
+     -31.9,
+     -31.62
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -2.2,
+      -2.2,
+      -2.2,
+      2.2,
+      2.2,
+      6.3
+     ],
+     "keywordSpreadBeforeDb": 8.5,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c232",
@@ -73201,12 +76217,25 @@
      "object": "keys"
     },
     "file": "audio/c/s/c232.ogg",
-    "durS": 1.78,
-    "peakDb": -12.89,
+    "durS": 1.785,
+    "peakDb": -14.25,
     "levelDb": [
      -31.86,
-     -31.57
-    ]
+     -31.61
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -2.4,
+      -2.4,
+      -4.4,
+      2.4,
+      2.4,
+      6.5
+     ],
+     "keywordSpreadBeforeDb": 10.9,
+     "keywordSpreadAfterDb": 0.1
+    }
    },
    {
     "id": "c233",
@@ -73218,12 +76247,25 @@
      "object": "bags"
     },
     "file": "audio/c/s/c233.ogg",
-    "durS": 1.882,
-    "peakDb": -14.48,
+    "durS": 1.889,
+    "peakDb": -16.99,
     "levelDb": [
-     -31.81,
-     -31.52
-    ]
+     -31.83,
+     -31.56
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -2.9,
+      -2.9,
+      -0.8,
+      0.8,
+      0.8,
+      6.3
+     ],
+     "keywordSpreadBeforeDb": 9.2,
+     "keywordSpreadAfterDb": 0.1
+    }
    },
    {
     "id": "c234",
@@ -73235,12 +76277,25 @@
      "object": "pens"
     },
     "file": "audio/c/s/c234.ogg",
-    "durS": 1.732,
-    "peakDb": -14.4,
+    "durS": 1.737,
+    "peakDb": -15.79,
     "levelDb": [
-     -31.84,
-     -31.56
-    ]
+     -31.89,
+     -31.61
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -3.8,
+      -3.8,
+      -1.6,
+      1.6,
+      1.6,
+      4.7
+     ],
+     "keywordSpreadBeforeDb": 8.5,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c235",
@@ -73252,12 +76307,25 @@
      "object": "plates"
     },
     "file": "audio/c/s/c235.ogg",
-    "durS": 1.623,
-    "peakDb": -13.35,
+    "durS": 1.632,
+    "peakDb": -15.3,
     "levelDb": [
-     -31.95,
-     -31.64
-    ]
+     -31.77,
+     -31.54
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -3.0,
+      -3.0,
+      1.2,
+      -1.2,
+      -1.2,
+      6.0
+     ],
+     "keywordSpreadBeforeDb": 8.9,
+     "keywordSpreadAfterDb": 0.1
+    }
    },
    {
     "id": "c236",
@@ -73269,12 +76337,25 @@
      "object": "books"
     },
     "file": "audio/c/s/c236.ogg",
-    "durS": 1.699,
-    "peakDb": -14.13,
+    "durS": 1.785,
+    "peakDb": -15.53,
     "levelDb": [
-     -31.83,
-     -31.56
-    ]
+     -31.95,
+     -31.71
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -1.3,
+      -1.3,
+      0.4,
+      -0.4,
+      -0.4,
+      8.3
+     ],
+     "keywordSpreadBeforeDb": 9.6,
+     "keywordSpreadAfterDb": 0.1
+    }
    },
    {
     "id": "c237",
@@ -73286,12 +76367,25 @@
      "object": "drums"
     },
     "file": "audio/c/s/c237.ogg",
-    "durS": 1.639,
-    "peakDb": -14.11,
+    "durS": 1.642,
+    "peakDb": -16.43,
     "levelDb": [
-     -31.84,
-     -31.48
-    ]
+     -32.02,
+     -31.74
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -5.0,
+      -5.0,
+      -0.8,
+      0.8,
+      0.8,
+      2.7
+     ],
+     "keywordSpreadBeforeDb": 7.7,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c238",
@@ -73303,12 +76397,25 @@
      "object": "gloves"
     },
     "file": "audio/c/s/c238.ogg",
-    "durS": 1.733,
-    "peakDb": -14.02,
+    "durS": 1.746,
+    "peakDb": -16.91,
     "levelDb": [
-     -31.72,
-     -31.43
-    ]
+     -31.85,
+     -31.58
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -3.0,
+      -3.0,
+      -0.9,
+      0.9,
+      0.9,
+      6.6
+     ],
+     "keywordSpreadBeforeDb": 9.6,
+     "keywordSpreadAfterDb": 0.0
+    }
    },
    {
     "id": "c239",
@@ -73320,12 +76427,25 @@
      "object": "books"
     },
     "file": "audio/c/s/c239.ogg",
-    "durS": 1.663,
-    "peakDb": -13.28,
+    "durS": 1.763,
+    "peakDb": -15.87,
     "levelDb": [
-     -31.81,
-     -31.52
-    ]
+     -31.89,
+     -31.63
+    ],
+    "levelling": {
+     "levelling": "words",
+     "wordGainsDb": [
+      -3.3,
+      -3.3,
+      -0.4,
+      0.4,
+      0.4,
+      8.3
+     ],
+     "keywordSpreadBeforeDb": 11.5,
+     "keywordSpreadAfterDb": 0.1
+    }
    }
   ],
   "maskers": {
